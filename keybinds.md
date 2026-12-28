@@ -1,6 +1,6 @@
-# Aroosh's RDR2 ModPack — Keybind Reference
+# Aroosh's RDR2 ModPack - Keybind Reference
 
-**Scope:** all 59 main entries and all 3 optional overhauls in the current `mod-index.md` (62 entries total), including ScriptHookRDR2DotNet V2 and Cowboy Radio. The two mod-management utilities are listed separately at the end because they do not add in-game controls.
+**Scope:** all 56 main entries and all 3 optional overhauls in the current `mod-index.md` (59 entries total), including ScriptHookRDR2DotNet V2. Removed entries are not listed. The two mod-management utilities are listed separately at the end because they do not add in-game controls.
 
 **Last reviewed:** 29 December 2026
 
@@ -31,7 +31,7 @@
 | Catalogue Improvements | No dedicated keybind documented; catalogue/UI changes. | N/A |
 | Extended Player Animations | No dedicated keybind documented; animation replacements and additions are passive. | N/A |
 | A.E.M.: Authentic Euphoria Motions | No dedicated keybind documented; LML physics/animation file changes. | N/A |
-| Gun Tricks | **Double-tap TAB** to start spinning; tap **TAB** again to stop/holster. Press **1–4** to select an equipped trick. **Ctrl + TAB** opens settings. The menu-open key is configurable in the mod INI; the spin key is changed through the game's key bindings. | Gamepad supported; the page describes the same feature but does not provide a separate universal button map. [Author documentation](https://www.nexusmods.com/reddeadredemption2/mods/818?tab=docs) |
+| Gun Tricks | **Double-tap TAB** to start spinning; tap **TAB** again to stop/holster. Press **1-4** to select an equipped trick. **Ctrl + TAB** opens settings. The menu-open key is configurable in the mod INI; the spin key is changed through the game's key bindings. | Gamepad supported; the page describes the same feature but does not provide a separate universal button map. [Author documentation](https://www.nexusmods.com/reddeadredemption2/mods/818?tab=docs) |
 | Kill Yourself 2.1 | With a one-handed gun equipped: tap **T** for the quick animation; hold **T** for the Billy Midnight animation; **K** triggers the manual animation. While targeting an NPC, **O** selects that NPC, then perform an animation. Keys/features are configurable in `KillYourself.ini`. | With a one-handed gun out, press **D-pad Right**. To select an NPC, target them and press D-pad Right, then stop targeting to see the prompt. [Author page](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/) |
 
 ## 02 | Gameplay, Combat & Law
@@ -39,9 +39,9 @@
 | Mod | Keyboard controls / status | Controller / configuration |
 |---|---|---|
 | Duels | **G** is reported as the challenge key after antagonising an NPC (hold G in the older Shtivi release). The linked Nexus page is the older Duels mod; verify the prompt and `Duels.ini` in the exact installed build before relying on this. [Mod page](https://www.nexusmods.com/reddeadredemption2/mods/500) · [community guide describing G](https://steamcommunity.com/sharedfiles/filedetails/?id=3407834137) | No reliable controller mapping confirmed in the reviewed page. |
-| Rededrunk's Ultimate Combat Overhaul | No dedicated keybind documented for the selected overhaul package. Its gameplay changes are primarily configuration/file based. | N/A |
+| Rededrunk's Ultimate Combat Overhaul (AI Base only) | No dedicated keybind documented for the selected AI Base package. Its gameplay changes are primarily configuration/file based. | N/A |
 | Crime and Law Rebalance and Enhancement | No dedicated mod-specific hotkey documented; law changes are passive. | N/A |
-| Masked (Bounty and Honor) | No dedicated hotkey documented; use the game's normal mask/identity controls. | Vanilla controls. |
+| Masked (Bounty and Honor) | The optional honor-value readout can be triggered with **Left Alt**; this pack disables it through `[HonorDisplay] Enabled=0` in `Masked.ini`. | The readout can also be triggered with **D-pad Down**; its display is disabled in this pack while masked bounty/honor protection remains enabled. |
 | Kill Children | No dedicated keybind documented in the reviewed mod listing. | Not documented. |
 | Drag NPCs | The scripted version includes `DragPeds_Scripted_Config.ini`, which allows the keyboard bindings for dragging/shoving to be changed. The current public page confirms configurability and controller support but does **not** clearly state the default keyboard key; do not assume it is the key from a similarly named “Drag NPCs Forcibly” mod. [Author's mod page and configuration discussion](https://www.rdr2mods.com/downloads/rdr2/scripts/278-drag-npcs/) | Controller support is included; exact default button not confirmed in the current page. |
 | Take NPCs Hostage | **Double-tap T** near an NPC while a pistol/revolver is equipped. | **Double-tap Right Stick**. [Current v2.0 instructions](https://www.nexusmods.com/reddeadredemption2/mods/1506?BH=1) |
@@ -65,7 +65,6 @@
 | Western Invest + Stew Pot | Current v3 changelog lists **E / D-pad Right** for Western Invest; **K** for bank withdrawal; **J** for stew recipes; **F8** to switch the Stew Pot renderer. Earlier builds may differ; check the installed version's INI. [Current author page/changelog](https://www.nexusmods.com/reddeadredemption2/mods/11044) | D-pad Right opens Western Invest. Other actions are primarily keyboard-configurable; confirm the current INI for controller equivalents. |
 | Ranching | No dedicated global hotkey confirmed in the reviewed documentation; ranch interactions are prompt/menu based. | Contextual prompts. |
 | Hunting Service | No global hotkey documented; request hunts through station clerks/postmasters and use the resulting contextual prompts. | Contextual prompts. |
-| HeartLand Ranch | **E** at the deed post east of Valentine station to buy the homestead. **F6** opens the ranch menu; Left/Right changes section, Up/Down selects, Enter confirms, Backspace goes back. All keys can be changed in `HeartlandsRanch.ini`. [Current author page](https://www.nexusmods.com/reddeadredemption2/mods/11385) | No separate controller map listed in the reviewed instructions. |
 | Ultimate Hunting Camp Overhaul | No global camp-menu hotkey: the mod activates automatically and most interactions use contextual prompts near vendors. Mouse/keyboard menus: left-click selects, right-click backs out, middle mouse changes a multi-option selection. Default menu keys: **Enter** accept, **Backspace** back, **W/A/S/D** navigate. These INPUT controls are configurable in `UHCO.ini`. [Author controls](https://www.nexusmods.com/reddeadredemption2/mods/10807) | **A / X** accept, **B / Circle** back, D-pad navigates. |
 
 ## 04 | Companions, Horses & Transportation
@@ -91,7 +90,6 @@
 | Nuevo Paraíso: The Forgotten Frontier | No gameplay hotkey documented; map/world expansion. | N/A |
 | Red Dead Presence | No gameplay hotkey; Discord Rich Presence runs passively. | N/A |
 | Random Events Mod (REM) | **F12** opens the mod menu. | **RB + X** opens the menu. Controller menu key can be changed in the INI. [Current author page](https://www.nexusmods.com/reddeadredemption2/mods/9379) |
-| Cowboy Radio | Hold **T** to open the radio wheel; **Enter** skips the current song; **LMB / RMB** adjusts volume. `open_key` and `skip_key` are configurable in `CowboyRadio.ini`. Set `media_player_mode = true` for on-foot radio use (off by default). [Current v1.1.1 author page](https://www.nexusmods.com/reddeadredemption2/mods/11288) | Hold **RB + X** (Xbox) / **R1 + Square** (PlayStation) to open; **L3** skips; D-pad Left/Right adjusts volume. |
 
 ## 06 | Navigation & Interface
 
@@ -107,7 +105,6 @@
 | Engine Fix and Improvements: Stutter Begone | No gameplay hotkey; performance/engine fix. | N/A |
 | Graphics.ytd Crash Fix | No gameplay hotkey; crash-fix plugin. | N/A |
 | Keyboard Input Lag Fix | No gameplay hotkey; input-lag workaround plugin. | N/A |
-| Periodic 5-Second Stutter Fix | No gameplay hotkey; background performance fix. | N/A |
 
 ## Optional Overhauls
 
@@ -123,15 +120,15 @@ These are the conflicts worth addressing before enabling the whole pack. A share
 
 | Key | Mods | Assessment / recommendation |
 |---|---|---|
-| **T** | Kill Yourself 2.1; Take NPCs Hostage; Cowboy Radio; enRAGE (contextual) | **Three shared defaults plus one contextual use.** Kill Yourself uses tap/hold T; Hostage uses double-tap T; Cowboy Radio opens its wheel while T is held. enRAGE uses T at a telegraph clerk. Rebind Cowboy Radio or another T action in its INI before using all three; test the clerk prompt separately. |
-| **F6** | HeartLand Ranch; T.W.O. | **Confirmed shared default.** HeartLand Ranch opens its ranch menu; T.W.O. toggles wildlife overhaul on/off. Rebind one before enabling both. |
+| **T** | Kill Yourself 2.1; Take NPCs Hostage; enRAGE (contextual) | Kill Yourself uses tap/hold T; Take NPCs Hostage uses double-tap T; enRAGE uses T at a telegraph clerk. These are overlapping defaults with different activation contexts. Rebind one if inputs interfere, then test the clerk prompt separately. |
+| **F6** | T.W.O.; vanilla Photo Mode | T.W.O. uses F6 to toggle the wildlife overhaul, which is also the vanilla Photo Mode key on the documented keyboard layout. If this causes accidental toggles, change T.W.O.'s key in `TrueWildlifeOverhaul.cs`. |
 | **F11** | enRAGE | enRAGE uses F11 by default. Its menu key is configurable (including combinations such as Shift+F9 or Ctrl+End); check for any other installed script using F11. |
 | **F12** | Random Events Mod | REM uses F12 by default. No second F12 binding is documented among this pack's confirmed controls. |
 | **F9** | Unbridled; T.W.O. | Unbridled opens its menu with F9. T.W.O. explicitly leaves F9 unused to avoid a known conflict with Ped Damage Overhaul; no direct conflict between these two is documented. |
 | **G** | Useful Radar; Duels | Useful Radar uses G for its options while Radar Mode is active. The older Duels mod is reported to use G to challenge an NPC. This is context-dependent; if both actions misfire, rebind one. |
-| **E** | Western Invest; HeartLand Ranch | Western Invest uses E for its supported post-office interface; HeartLand Ranch uses E at its deed post. These are location/context-specific, so this is not a confirmed collision in normal use. |
+| **E** | Western Invest | Western Invest uses E for its supported post-office interface. This is a contextual interaction, not a global shortcut. |
 | **TAB** | Gun Tricks; vanilla game | Gun Tricks double-taps TAB to spin and uses Ctrl+TAB for settings. Check the game's normal TAB action and any other script using TAB. |
-| **ALT** | Useful Radar; vanilla game | Useful Radar inherits the game's Show Info / Change Radar Mode key (ALT by default). Changing that vanilla binding also changes the radar activation key. |
+| **ALT** | Useful Radar; vanilla game | Useful Radar inherits the game's Show Info / Change Radar Mode key (ALT by default). Changing that vanilla binding also changes the radar activation key. Masked's optional honor readout also uses Left Alt, but this pack disables that display in `Masked.ini`. |
 
 ### Other contextual controls worth knowing
 
@@ -140,7 +137,7 @@ These are the conflicts worth addressing before enabling the whole pack. A share
 - **Banks of the West** binds the robbery clerk interaction to `INPUT_INTERACT_OPTION1` by default; this is a contextual prompt, not a global shortcut.
 - **Drag NPCs** has a configurable keyboard binding, but the current public documentation does not establish the default for the exact version in this pack. Inspect `DragPeds_Scripted_Config.ini` rather than borrowing a key from a different drag mod.
 
-## Mod-management utilities (listed separately from the 62 main/optional entries)
+## Mod-management utilities (listed separately from the 59 main/optional entries)
 
 | Utility | Keybind status |
 |---|---|
@@ -151,27 +148,26 @@ These are the conflicts worth addressing before enabling the whole pack. A share
 
 ## Research notes and source links
 
-The key mappings above were checked against the current author documentation where available. Cowboy Radio controls are from its v1.1.1 page. ScriptHookRDR2DotNet V2 is an additional .NET scripting extension, not a base-hook replacement, and has no gameplay hotkey. The most detailed control references are:
+The key mappings above were checked against current author documentation where available. ScriptHookRDR2DotNet V2 is an additional .NET scripting extension, not a base-hook replacement, and has no gameplay hotkey. Masked's optional honor readout is disabled in this pack, so its Left Alt / D-pad Down display trigger is listed for reference only. The most detailed control references are:
 
-- [Rampage Trainer — Nexus documentation](https://www.nexusmods.com/reddeadredemption2/mods/233?tab=docs)
-- [Gun Tricks — Nexus documentation](https://www.nexusmods.com/reddeadredemption2/mods/818?tab=docs)
-- [Kill Yourself 2.1 — RDR2Mods](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/)
-- [Take NPCs Hostage — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/1506)
-- [Drag NPC's — RDR2Mods](https://www.rdr2mods.com/downloads/rdr2/scripts/278-drag-npcs/)
-- [Seats — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/474)
-- [enRAGE — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/10967)
-- [Banks of the West — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/7289)
-- [Western Invest + Stew Pot — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/11044)
-- [HeartLand Ranch — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/11385)
-- [Ultimate Hunting Camp Overhaul — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/10807)
-- [Ultimate Wagon — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/7264)
-- [Dog Companion — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/725)
-- [Companion System — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/1065)
-- [Unbridled — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/12456)
-- [Random Events Mod — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/9379)
-- [Useful Radar — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/12304)
-- [T.W.O. — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/8215)
-- [Cowboy Radio — Nexus](https://www.nexusmods.com/reddeadredemption2/mods/11288)
-- [ScriptHookRDR2DotNet V2 — GitHub](https://github.com/Halen84/ScriptHookRDR2DotNet-V2)
+- [Rampage Trainer - Nexus documentation](https://www.nexusmods.com/reddeadredemption2/mods/233?tab=docs)
+- [Gun Tricks - Nexus documentation](https://www.nexusmods.com/reddeadredemption2/mods/818?tab=docs)
+- [Kill Yourself 2.1 - RDR2Mods](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/)
+- [Take NPCs Hostage - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/1506)
+- [Drag NPC's - RDR2Mods](https://www.rdr2mods.com/downloads/rdr2/scripts/278-drag-npcs/)
+- [Seats - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/474)
+- [enRAGE - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/10967)
+- [Banks of the West - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/7289)
+- [Western Invest + Stew Pot - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/11044)
+- [Ultimate Hunting Camp Overhaul - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/10807)
+- [Ultimate Wagon - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/7264)
+- [Dog Companion - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/725)
+- [Companion System - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/1065)
+- [Unbridled - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/12456)
+- [Random Events Mod - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/9379)
+- [Useful Radar - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/12304)
+- [Masked (Bounty and Honor) - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/8287)
+- [T.W.O. - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/8215)
+- [ScriptHookRDR2DotNet V2 - GitHub](https://github.com/Halen84/ScriptHookRDR2DotNet-V2)
 
 For entries marked “no dedicated keybind documented”, I reviewed the linked mod listing and available public description/documentation but did not find a reliable separate hotkey to record. That status should be upgraded if the installed archive's README/INI reveals a key not stated on the public page.
