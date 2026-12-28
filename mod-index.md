@@ -1,4 +1,4 @@
-# Aroosh’s RDR2 ModPack — Complete Mod Index
+# Aroosh’s RDR2 ModPack - Complete Mod Index
 
 **THE WESTERN SANDBOX**
 
@@ -8,13 +8,13 @@ This is the ordered inventory for the collection. It is an index, not a substitu
 
 ## Collection totals
 
-- **59 main entries** across eight categories. This total includes base runtimes, loaders, unlockers, fixes and gameplay/content mods.
+- **56 main entries** across eight categories. This total includes base runtimes, loaders, unlockers, fixes and gameplay/content mods.
 - **3 optional overhauls** kept separate from the main installation.
 - **2 mod-management utilities**, excluded from the main and optional counts.
-- **62 main + optional entries** in the gameplay/loadout documentation (59 main + 3 optional).
+- **59 main + optional entries** in the gameplay/loadout documentation (56 main + 3 optional).
 
 > [!IMPORTANT]
-> The list contains both actual gameplay mods and supporting infrastructure. Script Hook RDR2 is the base runtime; ScriptHookRDR2DotNet V2 is an additional .NET extension. They are not interchangeable. See [README note 1](README.md#note-1) and [note 15](README.md#note-15).
+> The list contains both gameplay mods and supporting infrastructure. Script Hook RDR2 is the base runtime; ScriptHookRDR2DotNet V2 is an additional .NET extension. They are not interchangeable. See [README note 1](README.md#note-1) and [note 15](README.md#note-15).
 
 ## 00 | Core & Foundation
 
@@ -38,19 +38,19 @@ This is the ordered inventory for the collection. It is an index, not a substitu
 | 03 | **Extended Player Animations** | Adds/reworks player animation options. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/1420) |
 | 04 | **A.E.M.: Authentic Euphoria Motions** | Euphoria/physics behaviour package; watch shared `physicstasks.ymt` replacements. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/1675) |
 | 05 | **Gun Tricks** | Adds weapon flourish/spinning features; requires online-content unlocker support. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/818) |
-| 06 | **Kill Yourself 2.1** | Player animation/exit feature; T key overlaps with Hostage and Cowboy Radio. | [Author / download page](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/) |
+| 06 | **Kill Yourself 2.1** | Player animation/exit feature; T key overlaps with Take NPCs Hostage; enRAGE also uses T for a contextual telegraph-clerk interaction. | [Author / download page](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/) |
 
 ## 02 | Gameplay, Combat & Law
 
 | # | Entry | Purpose / important note | Source |
 |---:|---|---|---|
 | 01 | **Duels** | Adds duel/challenge interactions; reported G interaction can overlap with Useful Radar in context. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/500) |
-| 02 | **Rededrunk's Ultimate Combat Overhaul** | Combat and damage overhaul; inspect optional files and preserve/remove Dead Eye file as desired. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/5731) |
+| 02 | **Rededrunk's Ultimate Combat Overhaul (AI Base only)** | Install the separate AI Base optional file instead of the main package; never mix both. AI Base focuses on enemy AI behaviour. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/5731) |
 | 03 | **Crime and Law Rebalance and Enhancement** | Rebalances law, crime and witness behaviour. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/569) |
-| 04 | **Masked (Bounty and Honor)** | Changes bounty/honor handling for masked crimes; author documents free-roam testing. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/8287) |
+| 04 | **Masked (Bounty and Honor)** | Changes bounty/honor handling for masked crimes. This pack disables only the optional numeric honor readout in `Masked.ini` under `[HonorDisplay]`. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/8287) |
 | 05 | **Kill Children** | Changes NPC interaction rules involving child NPCs; read the source page carefully. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/199) |
 | 06 | **Drag NPCs** | Adds NPC dragging; inspect the exact installed INI for its configurable key. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/1386) |
-| 07 | **Take NPCs Hostage** | Hostage interaction; double-tap T overlaps with Kill Yourself and Cowboy Radio. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/1506) |
+| 07 | **Take NPCs Hostage** | Hostage interaction; double-tap T overlaps with Kill Yourself, while enRAGE has a separate contextual T interaction. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/1506) |
 | 08 | **Seats** | Adds usable seating/interactions. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/474) |
 | 09 | **enRAGE: Living World and Nemesis System** | Living-world and nemesis/event framework; early-access caveat and runtime alternatives apply. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/10967) |
 | 10 | **Improved Wanted System** | Adds dynamic wanted-system behaviour/posters; V2 and LML are listed requirements. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/11343) |
@@ -59,7 +59,7 @@ This is the ordered inventory for the collection. It is an index, not a substitu
 
 | # | Entry | Purpose / important note | Source |
 |---:|---|---|---|
-| 01 | **Banks of the West: Bank Robberies and Death Rebalance** | Bank robbery, banking and death-penalty systems; separate banking layer from Western Invest. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/7289) |
+| 01 | **Banks of the West: Bank Robberies and Death Rebalance** | Keep its robbery and law mechanics; set `DisableBanking = 1` in `BankRobberyLawBridge.ini` so Western Invest is the only banking interface. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/7289) |
 | 02 | **Buyable Properties** | Adds purchasable properties; listed dependency for Ranching. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/820) |
 | 03 | **Selling Guns** | Adds gun-selling interactions at gunsmiths. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/245) |
 | 04 | **Jobs Mod** | Adds in-world jobs and clerk interactions. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/1183) |
@@ -71,8 +71,7 @@ This is the ordered inventory for the collection. It is an index, not a substitu
 | 10 | **Western Invest + Stew Pot** | Adds businesses, investments, bank/post-office and stew-pot systems; has its own economy layer. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/11044) |
 | 11 | **Ranching** | Adds ranch ownership/management; depends on Buyable Properties and has runtime wording caveat. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/10268) |
 | 12 | **Hunting Service** | Adds hunt orders and animal delivery service; station/postmaster prompts overlap with other clerk mods. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/12025) |
-| 13 | **HeartLand Ranch** | Adds ranch progression, livestock, crops, staff and horse breeding; F6 menu and separate save file. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/11385) |
-| 14 | **Ultimate Hunting Camp Overhaul** | Adds upgradable hunting camp, vendors, processing, deliveries and legendary hunts; runtime docs differ. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/10807) |
+| 13 | **Ultimate Hunting Camp Overhaul** | Adds upgradable hunting camp, vendors, processing, deliveries and legendary hunts; runtime docs differ. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/10807) |
 
 ## 04 | Companions, Horses & Transportation
 
@@ -94,10 +93,9 @@ This is the ordered inventory for the collection. It is an index, not a substitu
 |---:|---|---|---|
 | 01 | **Custom Gang Mod** | Adds gang creation/customisation and gang NPC features; test alongside follower systems. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/1240) |
 | 02 | **Cabin at the Lake** | Adds a cabin/location to the world. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/6705) |
-| 03 | **Nuevo Paraíso: The Forgotten Frontier** | Adds the Nuevo Paraíso map/world expansion; Mexico train compatibility caveat with Trains Restored. | [Author / download page](https://archive.org/details/nuevo-paraiso-the-forgotten-frontier) |
+| 03 | **Nuevo Paraíso: The Forgotten Frontier** | Archived project link, not an active creator-hosted page; original Nexus listing was removed after a rights-holder notice. Verify source/permissions before downloading. Mexico train compatibility caveat also applies. | [Archived project files](https://archive.org/details/nuevo-paraiso-the-forgotten-frontier) |
 | 04 | **Red Dead Presence** | Discord Rich Presence integration; passive and not an ambient-event mod. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/3268) |
 | 05 | **Random Events Mod (REM)** | Adds dynamic world events; F12 menu default; V2 requirement. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/9379) |
-| 06 | **Cowboy Radio** | Adds up to three MP3 radio stations; requires Script Hook V2, .NET V2, LML and ASI loader; hold T opens wheel. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/11288) |
 
 ## 06 | Navigation & Interface
 
@@ -113,7 +111,6 @@ This is the ordered inventory for the collection. It is an index, not a substitu
 | 02 | **Engine Fix and Improvements: Stutter Begone** | Engine, memory and stability fixes; choose one periodic-stutter workaround. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/12140) |
 | 03 | **Graphics.ytd Crash Fix** | Crash workaround for `graphics.ytd`-related issues. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/5250) |
 | 04 | **Keyboard Input Lag Fix** | Targeted workaround for a specific Social Club keyboard-input issue; not a general keyboard repair. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/4490) |
-| 05 | **Periodic 5-Second Stutter Fix** | Standalone periodic-stutter workaround; do not run alongside Engine Fix built-in cache workaround. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/12327) |
 
 ## Optional Overhauls
 
@@ -132,7 +129,7 @@ These are desktop/file-management tools, not in-game mods. They are listed for c
 | # | Utility | Purpose | Source |
 |---:|---|---|---|
 | 01 | **CLEAN: Mod Remover and Holster** | Mod cleanup/removal utility. Use carefully and keep a backup before removing files. | [Nexus page](https://www.nexusmods.com/reddeadredemption2/mods/8084) |
-| 02 | **Sir Joseph’s Fancy RDR2 Mod Manager** | Mod-management utility; no verified public download link is recorded in this index. | No verified link |
+| 02 | **Sir Joseph’s Fancy RDR2 Mod Manager** | Mod-management utility for enabling/disabling ASI and LML mods. | [Nexus page](https://www.nexusmods.com/reddeadredemption2/mods/10762) |
 
 ## Installation and compatibility cross-references
 
@@ -142,14 +139,14 @@ These are desktop/file-management tools, not in-game mods. They are listed for c
 
 ### Important integration points
 
-- **Base runtime vs .NET extension:** choose the base Script Hook required by each mod. ScriptHookRDR2DotNet V2 is an additional .NET scripting extension and requires Alexander Blade’s C++ Script Hook. Cowboy Radio requires Script Hook RDR2 V2, .NET V2, LML and an ASI loader.
+- **Base runtime vs .NET extension:** choose the base Script Hook required by each mod. ScriptHookRDR2DotNet V2 is an additional .NET scripting extension and requires Alexander Blade’s C++ Script Hook.
 - **Online-content unlocker:** use only one unlocker. The selected option is Sir Joseph’s Enhanced Online Content Unlocker.
 - **Red Dead Offline + WhyEm:** install Red Dead Offline before the matching WhyEm RDO Edition; do not mix WhyEm variants.
 - **Mexico trains:** Trains Restored conflicts with the Forgotten Frontier Mexico train files; follow the README removal instructions if combining them.
-- **Periodic stutter fixes:** choose either Engine Fix’s built-in Windows 11 network-state cache or the standalone Periodic 5-Second Stutter Fix, not both.
-- **Keybinds:** T is shared by Kill Yourself, Take NPCs Hostage and Cowboy Radio; enRAGE also uses T at a specific telegraph-clerk interaction. HeartLand Ranch and optional T.W.O. both use F6 by default.
+- **Periodic stutter fixes:** this collection uses Engine Fix’s built-in `CacheNetworkStateQueries` workaround. The standalone Periodic 5-Second Stutter Fix is excluded.
+- **Keybinds:** T is used by Kill Yourself and Take NPCs Hostage, with an additional contextual T interaction in enRAGE. Optional T.W.O. uses F6, which is also the vanilla Photo Mode key.
 - **Shared systems are not automatically file conflicts:** banking, law, horses, companions, animals, jobs and cargo have documented overlaps to test, but only confirmed incompatibilities are labelled as such in the README.
 
 ## Count and scope convention
 
-The main total counts every entry in the eight main category tables, including runtime components and support utilities. Optional overhauls (3) and mod-management utilities (2) are counted separately; neither is folded into the 59-entry main total. The list records the selected collection, not every optional file or dependency offered by each author. Exact archive versions can change; check the linked page and the installed archive before updating.
+The main total counts every entry in the eight main category tables, including runtime components and support utilities. Optional overhauls (3) and mod-management utilities (2) are counted separately; neither is folded into the 56-entry main total. The list records the selected collection, not every optional file or dependency offered by each author. Exact archive versions can change; check the linked page and the installed archive before updating.
