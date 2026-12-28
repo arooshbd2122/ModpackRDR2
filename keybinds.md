@@ -32,7 +32,7 @@
 | Extended Player Animations | No dedicated keybind documented; animation replacements and additions are passive. | N/A |
 | A.E.M.: Authentic Euphoria Motions | No dedicated keybind documented; LML physics/animation file changes. | N/A |
 | Gun Tricks | **Double-tap TAB** to start spinning; tap **TAB** again to stop/holster. Press **1-4** to select an equipped trick. **Ctrl + TAB** opens settings. The menu-open key is configurable in the mod INI; the spin key is changed through the game's key bindings. | Gamepad supported; the page describes the same feature but does not provide a separate universal button map. [Author documentation](https://www.nexusmods.com/reddeadredemption2/mods/818?tab=docs) |
-| Kill Yourself 2.1 | With a one-handed gun equipped: tap **T** for the quick animation; hold **T** for the Billy Midnight animation; **K** triggers the manual animation. While targeting an NPC, **O** selects that NPC, then perform an animation. Keys/features are configurable in `KillYourself.ini`. | With a one-handed gun out, press **D-pad Right**. To select an NPC, target them and press D-pad Right, then stop targeting to see the prompt. [Author page](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/) |
+| Kill Yourself 2.1 | **Recommended pack configuration:** set `MANUAL_MODE=Delete` and `MULTI_MODE=Insert` in `KillYourself.ini` (defaults: **K** and **T**). With a one-handed gun equipped, the multi-mode shortcut triggers the quick/Billy Midnight animations; the manual-mode shortcut triggers the manual animation. While targeting an NPC, **O** selects that NPC, then perform an animation. | With a one-handed gun out, press **D-pad Right**. To select an NPC, target them and press D-pad Right, then stop targeting to see the prompt. [Author page](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/) |
 
 ## 02 | Gameplay, Combat & Law
 
@@ -120,7 +120,8 @@ These are the conflicts worth addressing before enabling the whole pack. A share
 
 | Key | Mods | Assessment / recommendation |
 |---|---|---|
-| **T** | Kill Yourself 2.1; Take NPCs Hostage; enRAGE (contextual) | Kill Yourself uses tap/hold T; Take NPCs Hostage uses double-tap T; enRAGE uses T at a telegraph clerk. These are overlapping defaults with different activation contexts. Rebind one if inputs interfere, then test the clerk prompt separately. |
+| **T** | Take NPCs Hostage; enRAGE (contextual) | Take NPCs Hostage uses double-tap T; enRAGE uses T at a telegraph clerk. Kill Yourself 2.1 is moved off T by the recommended `MULTI_MODE=Insert` setting in `KillYourself.ini`. |
+| **K** | Western Invest + Stew Pot; Kill Yourself 2.1 (default only) | Western Invest uses K for bank withdrawal. Kill Yourself 2.1's default manual-mode key is K; set `MANUAL_MODE=Delete` to avoid the overlap. |
 | **F6** | T.W.O.; vanilla Photo Mode | T.W.O. uses F6 to toggle the wildlife overhaul, which is also the vanilla Photo Mode key on the documented keyboard layout. If this causes accidental toggles, change T.W.O.'s key in `TrueWildlifeOverhaul.cs`. |
 | **F11** | enRAGE | enRAGE uses F11 by default. Its menu key is configurable (including combinations such as Shift+F9 or Ctrl+End); check for any other installed script using F11. |
 | **F12** | Random Events Mod | REM uses F12 by default. No second F12 binding is documented among this pack's confirmed controls. |
