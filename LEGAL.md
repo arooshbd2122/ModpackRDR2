@@ -28,7 +28,7 @@ Each mod is credited by name and linked to its original or designated hosting pa
 | [Extended Player Animations](https://www.nexusmods.com/reddeadredemption2/mods/1420) | iAbokai |
 | [A.E.M.: Authentic Euphoria Motions](https://www.nexusmods.com/reddeadredemption2/mods/1675) | VolaticWolf |
 | [Gun Tricks](https://www.nexusmods.com/reddeadredemption2/mods/818) | RampageDev |
-| [The Roping Mod: Well Easy Way Out](https://www.nexusmods.com/reddeadredemption2/mods/12574) | Original creator not identified in the supplied mod description; uploader states they did not create it |
+| [Kill Yourself 2.1](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/) | rejuvenate |
 | [Duels](https://www.nexusmods.com/reddeadredemption2/mods/500) | Shtivi |
 | [Rededrunk's Ultimate Combat Overhaul](https://www.nexusmods.com/reddeadredemption2/mods/5731) | Rededrunk |
 | [Crime and Law Rebalance and Enhancement](https://www.nexusmods.com/reddeadredemption2/mods/569) | Blackjacks420n |
@@ -51,6 +51,8 @@ Each mod is credited by name and linked to its original or designated hosting pa
 | [Western Invest + Stew Pot](https://www.nexusmods.com/reddeadredemption2/mods/11044) | CanonLabz |
 | [Ranching](https://www.nexusmods.com/reddeadredemption2/mods/10268) | M8Tmods |
 | [Hunting Service](https://www.nexusmods.com/reddeadredemption2/mods/12025) | Faen90 |
+| [HeartLand Ranch](https://www.nexusmods.com/reddeadredemption2/mods/11385) | Mortalscalar2 |
+| [Ultimate Hunting Camp Overhaul](https://www.nexusmods.com/reddeadredemption2/mods/10807) | alejahH |
 | [Dog Companion](https://www.nexusmods.com/reddeadredemption2/mods/725) | Shtivi |
 | [Companion System](https://www.nexusmods.com/reddeadredemption2/mods/1065) | bolmin70 |
 | [Ultimate Wagon: Balloon: Garages: Jobs Overhaul](https://www.nexusmods.com/reddeadredemption2/mods/7264) | AlejahH |
@@ -63,21 +65,20 @@ Each mod is credited by name and linked to its original or designated hosting pa
 | [Custom Gang Mod](https://www.nexusmods.com/reddeadredemption2/mods/1240) | SergeantJoe |
 | [Cabin at the Lake](https://www.nexusmods.com/reddeadredemption2/mods/6705) | Amnu42 |
 | [Nuevo Paraíso: The Forgotten Frontier](https://archive.org/details/nuevo-paraiso-the-forgotten-frontier) | Rixus724 and the Mexico Team |
-| [Red Dead Presence](https://www.nexusmods.com/reddeadredemption2/mods/3268) | cryyys |
+| [Red Dead Presence](https://www.nexusmods.com/reddeadredemption2/mods/3268) | root-cause (original project author; uploaded by cryyys) |
 | [Random Events Mod (REM)](https://www.nexusmods.com/reddeadredemption2/mods/9379) | knoxien |
-| [Fish Farm](https://www.nexusmods.com/reddeadredemption2/mods/10855) | gadinhodms94 |
 | [Useful Radar: Improved Waypoint System](https://www.nexusmods.com/reddeadredemption2/mods/12304) | riloband |
 | [Graphical Issues Fixes](https://www.nexusmods.com/reddeadredemption2/mods/3728) | OmdeHoek |
 | [Engine Fix and Improvements: Stutter Begone](https://www.nexusmods.com/reddeadredemption2/mods/12140) | LorenzoKy |
 | [Graphics.ytd Crash Fix](https://www.nexusmods.com/reddeadredemption2/mods/5250) | TuffyTown |
 | [Keyboard Input Lag Fix](https://www.nexusmods.com/reddeadredemption2/mods/4490) | StraussZelnick |
-| [Periodic 5-Second Stutter Fix](https://www.nexusmods.com/reddeadredemption2/mods/12327) | miles5566 |
-| [[RDR2 Care Overhaul: Player and Horse Care](https://www.nexusmods.com/reddeadredemption2/mods/10576)](https://www.nexusmods.com/reddeadredemption2/mods/10576) | See the linked source page |
+| [Periodic 5-Second Stutter Fix](https://www.nexusmods.com/reddeadredemption2/mods/12327) | skupcll (source repository: miles5566/game_fix) |
+| [RDR2 Care Overhaul: Player and Horse Care](https://www.nexusmods.com/reddeadredemption2/mods/10576) | RcnYn (creator credit: Ercan Ayan) |
 | [1899 Economy Overhaul](https://www.nexusmods.com/reddeadredemption2/mods/9116) | dev614 |
+| [T.W.O.: True Wildlife Overhaul](https://www.nexusmods.com/reddeadredemption2/mods/8215) | Pictoh |
 
 > [!NOTE]
-> **The Roping Mod: Well Easy Way Out** is listed with an attribution caveat. The description supplied for its page says the uploader did not create the mod and does not identify the original creator. Credit should be updated if the original author is identified.
-
+> The current list replaces The Roping Mod: Well Easy Way Out with **Kill Yourself 2.1**, credited to rejuvenate, and Fish Farm with **Ultimate Hunting Camp Overhaul**, credited to alejahH. The removed mods are not part of the current collection credit roster.
 
 ## Mod-management utility credits
 
