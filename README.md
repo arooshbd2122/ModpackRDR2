@@ -1,6 +1,6 @@
 <h1 align="center">Aroosh's RDR2 ModPack</h1>
 <p align="center"><em>The Western Sandbox</em></p>
-<p align="center">A Red Dead Redemption 2 Story Mode collection built for more things to do, more to own, and a world that feels alive, and all without losing the grounded Western atmosphere.</p>
+<p align="center">A Red Dead Redemption 2 Story Mode collection built for more things to do, more to own, and a world that feels alive — all without losing the grounded Western atmosphere.</p>
 
 ---
 
@@ -22,6 +22,7 @@
 ---
 
 ## Installation order and bundle structure
+**Download links point to each mod's actual hosting page.** The collection is not Nexus-only; some foundational tools and mods are hosted on RDR2Mods.com or elsewhere.
 **Main collection: 56 mods · Optional overhauls: 2 · Mod-management utilities: 2**
 
 Install bundles in numerical order where practical. Each bundle is independent enough to skip if you do not want that category, but **Core & Foundation** is required by many of the others. Install a small batch at a time and launch Story Mode between batches.
@@ -33,9 +34,9 @@ Install bundles in numerical order where practical. Each bundle is independent e
 | 01 | Script Hook RDR2 <sup><a href="#note-1">[1]</a></sup> | [Click me](https://www.dev-c.com/rdr2/scripthookrdr2/) |
 | 02 | Rampage Trainer | [Click me](https://www.nexusmods.com/reddeadredemption2/mods/233) |
 | 03 | Sir Joseph's Enhanced Online Content Unlocker | [Click me](https://www.nexusmods.com/reddeadredemption2/mods/11649) |
-| 04 | Red Dead Offline | Link not verified |
+| 04 | Red Dead Offline | [Click me](https://www.rdr2mods.com/downloads/rdr2/weapons/103-red-dead-offline/) |
 | 05 | WhyEm's DLC — Red Dead Offline Edition | [Click me](https://www.nexusmods.com/reddeadredemption2/mods/671) |
-| 06 | Lenny's Mod Loader (LML) | [Click me](https://www.nexusmods.com/reddeadredemption2/mods/115) |
+| 06 | Lenny's Mod Loader (LML) | [Click me](https://www.rdr2mods.com/downloads/rdr2/tools/76-lennys-mod-loader-rdr/) |
 | 07 | Sir Joseph's LML Startup Crash Fix | [Click me](https://www.nexusmods.com/reddeadredemption2/mods/8928) |
 
 ## 01 · Player, Character & Animations
