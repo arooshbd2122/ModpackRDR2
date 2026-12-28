@@ -1,6 +1,6 @@
 <h1 align="center">Aroosh's RDR2 ModPack</h1>
 <p align="center"><em>The Western Sandbox</em></p>
-<p align="center">A Red Dead Redemption 2 Story Mode collection built for more things to do, more to own, and a world that feels alive — all without losing the grounded Western atmosphere.</p>
+<p align="center">A Red Dead Redemption 2 Story Mode collection built for more things to do, more to own, and a world that feels alive, and all without losing the grounded Western atmosphere.</p>
 
 ---
 
