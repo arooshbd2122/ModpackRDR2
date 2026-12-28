@@ -173,6 +173,7 @@ Do these steps after copying the files. Back up your INIs, saves and mod-owned d
 
 - **Banks of the West:** open `BankRobberyLawBridge.ini` and set `DisableBanking = 1`. This turns off its teller deposit/withdrawal system while keeping bank robberies and law mechanics active. **Western Invest + Stew Pot** is the collection's single banking interface.
 - **Masked (Bounty and Honor):** in `Masked.ini`, set `Enabled=0` under `[HonorDisplay]`. This hides the numeric honor readout only. Leave the bounty and honor systems enabled so masked bounty protection and honor protection continue working.
+- **Kill Yourself 2.1:** in `KillYourself.ini`, set `MANUAL_MODE=Delete` and `MULTI_MODE=Insert` instead of the defaults `K` and `T`. This moves its manual and multi-mode shortcuts away from Western Invest + Stew Pot's `K` withdrawal shortcut and Take NPCs Hostage's double-tap `T`; enRAGE also uses `T` contextually at telegraph clerks.
 - **Rededrunk's Ultimate Combat Overhaul:** install the separate **AI Base** optional file instead of the normal main package. **Do not install both.** AI Base focuses on enemy AI behaviour and avoids the main package's player-side combat changes.
 
 ### File placement and load order
@@ -243,7 +244,7 @@ These notes separate confirmed requirements and documented incompatibilities fro
 
 <a id="note-10"></a>
 
-**[10] Kill Yourself 2.1.** Install `KillYourself.asi` and its INI in the game root; it requires Script Hook V2 and an ASI loader, not LML. Its default T key conflicts with Take NPCs Hostage's double-tap T, so rebind one of them before using both.
+**[10] Kill Yourself 2.1.** Install `KillYourself.asi` and its INI in the game root; it requires Script Hook V2 and an ASI loader, not LML. After installation, change `MANUAL_MODE=Delete` and `MULTI_MODE=Insert` in `KillYourself.ini` (defaults: `K` and `T`). This avoids the `K` withdrawal shortcut in Western Invest + Stew Pot and the double-tap `T` used by Take NPCs Hostage; enRAGE also uses `T` for its contextual telegraph-clerk interaction.
 
 <a id="note-11"></a>
 
@@ -272,7 +273,7 @@ These notes separate confirmed requirements and documented incompatibilities fro
 
 <a id="note-15"></a>
 
-**[15] Default keybind audit.** Kill Yourself and Take NPCs Hostage both use T, while enRAGE also uses T for its telegraph-clerk interaction. Optional T.W.O. uses F6, which is also the vanilla Photo Mode key on the documented keyboard layout. Useful Radar uses the game's radar-mode binding and has G/M/N options while active; see note [23].
+**[15] Default keybind audit.** Kill Yourself 2.1 defaults to `T` for multi-mode and `K` for manual mode, overlapping with Take NPCs Hostage's double-tap `T`, enRAGE's contextual telegraph-clerk interaction and Western Invest + Stew Pot's `K` withdrawal shortcut. Apply the recommended `Insert` and `Delete` rebinds in `KillYourself.ini` as described in note [10]. Optional T.W.O. uses F6, which is also the vanilla Photo Mode key on the documented keyboard layout. Useful Radar uses the game's radar-mode binding and has G/M/N options while active; see note [23].
 
 <a id="note-16"></a>
 
