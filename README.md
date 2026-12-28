@@ -1,6 +1,6 @@
 <h1 align="center">Aroosh's RDR2 ModPack</h1>
 <p align="center"><strong>THE WESTERN SANDBOX</strong></p>
-<p align="center">A Red Dead Redemption 2 Story Mode collection for more to do, more to own, and a world that feels alive, without losing the grounded Western atmosphere.</p>
+<p align="center">A curated Red Dead Redemption 2 Story Mode loadout built around grounded gameplay, useful systems, and a world with more to discover.</p>
 
 ---
 
@@ -16,10 +16,11 @@
 8. [07 | Performance, Fixes & Utilities](#07-performance-fixes-utilities)
 9. [Optional Overhauls](#optional-overhauls)
 10. [Mod Managers](#mod-managers)
-11. [Notes](#notes)
-12. [Replaced and Removed Entries](#replaced-and-removed-entries)
-13. [Complete Mod Index](mod-index.md)
-14. [Legal, Credits & Permissions](legal.md)
+11. [Post-install work](#post-install-work)
+12. [Notes](#notes)
+13. [Replaced and Removed Entries](#replaced-and-removed-entries)
+14. [Complete Mod Index](mod-index.md)
+15. [Legal, Credits & Permissions](legal.md)
 
 ---
 
@@ -37,7 +38,7 @@
 
 **Collection overview**
 
-- **Main collection:** 59 entries (including runtimes, loaders, content mods and supporting fixes)
+- **Main collection:** 56 entries across eight categories, including runtimes, loaders, gameplay mods and supporting fixes
 - **Optional overhauls:** 3
 - **Mod-management utilities:** 2
 
@@ -53,14 +54,14 @@ The remaining bundles are arranged in a practical order. Skip any category you d
 
 | # | Mod | Download |
 |---:|---|---|
-| 01 | Script Hook RDR2 <sup><a href="#note-1">[1]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.dev-c.com/rdr2/scripthookrdr2/) |
+| 01 | Script Hook RDR2 <sup><a href="#note-1">[1]</a></sup><sup><a href="#note-14">[14]</a></sup> | [Open mod page](https://www.dev-c.com/rdr2/scripthookrdr2/) |
 | 02 | Rampage Trainer | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/233) |
-| 03 | Sir Joseph's Enhanced Online Content Unlocker <sup><a href="#note-18">[18]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/11649) |
-| 04 | Red Dead Offline <sup><a href="#note-2">[2]</a></sup><sup><a href="#note-18">[18]</a></sup> | [Open mod page](https://www.rdr2mods.com/downloads/rdr2/weapons/103-red-dead-offline/) |
-| 05 | WhyEm's DLC: Red Dead Offline Edition <sup><a href="#note-2">[2]</a></sup><sup><a href="#note-18">[18]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/671) |
+| 03 | Sir Joseph's Enhanced Online Content Unlocker <sup><a href="#note-17">[17]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/11649) |
+| 04 | Red Dead Offline <sup><a href="#note-2">[2]</a></sup><sup><a href="#note-17">[17]</a></sup> | [Open mod page](https://www.rdr2mods.com/downloads/rdr2/weapons/103-red-dead-offline/) |
+| 05 | WhyEm's DLC: Red Dead Offline Edition <sup><a href="#note-2">[2]</a></sup><sup><a href="#note-17">[17]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/671) |
 | 06 | Lenny's Mod Loader (LML) | [Open mod page](https://www.rdr2mods.com/downloads/rdr2/tools/76-lennys-mod-loader-rdr/) |
 | 07 | Sir Joseph's LML Startup Crash Fix | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/8928) |
-| 08 | ScriptHookRDR2DotNet V2 <sup><a href="#note-15">[15]</a></sup><sup><a href="#note-24">[24]</a></sup> | [Download releases](https://github.com/Halen84/ScriptHookRDR2DotNet-V2/releases) |
+| 08 | ScriptHookRDR2DotNet V2 <sup><a href="#note-14">[14]</a></sup> | [Download releases](https://github.com/Halen84/ScriptHookRDR2DotNet-V2/releases) |
 
 ## 01 | Player, Character & Animations
 
@@ -69,57 +70,56 @@ The remaining bundles are arranged in a practical order. Skip any category you d
 | 01 | John Marston Restoration Project | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/478) |
 | 02 | Catalogue Improvements | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/5440) |
 | 03 | Extended Player Animations | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1420) |
-| 04 | A.E.M.: Authentic Euphoria Motions <sup><a href="#note-20">[20]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1675) |
-| 05 | Gun Tricks <sup><a href="#note-16">[16]</a></sup><sup><a href="#note-18">[18]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/818) |
-| 06 | Kill Yourself 2.1 <sup><a href="#note-11">[11]</a></sup><sup><a href="#note-16">[16]</a></sup> | [Open mod page](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/) |
+| 04 | A.E.M.: Authentic Euphoria Motions <sup><a href="#note-19">[19]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1675) |
+| 05 | Gun Tricks <sup><a href="#note-15">[15]</a></sup><sup><a href="#note-17">[17]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/818) |
+| 06 | Kill Yourself 2.1 <sup><a href="#note-10">[10]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/) |
 
 ## 02 | Gameplay, Combat & Law
 
 | # | Mod | Download |
 |---:|---|---|
 | 01 | Duels | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/500) |
-| 02 | Rededrunk's Ultimate Combat Overhaul <sup><a href="#note-3">[3]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/5731) |
+| 02 | Rededrunk's Ultimate Combat Overhaul (AI Base only) <sup><a href="#note-3">[3]</a></sup><sup><a href="#note-14">[14]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/5731) |
 | 03 | Crime and Law Rebalance and Enhancement <sup><a href="#note-4">[4]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/569) |
-| 04 | Masked (Bounty and Honor) <sup><a href="#note-4">[4]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/8287) |
+| 04 | Masked (Bounty and Honor) <sup><a href="#note-4">[4]</a></sup><sup><a href="#note-12">[12]</a></sup><sup><a href="#note-14">[14]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/8287) |
 | 05 | Kill Children | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/199) |
 | 06 | Drag NPCs | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1386) |
 | 07 | Take NPCs Hostage | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1506) |
 | 08 | Seats | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/474) |
-| 09 | enRAGE: Living World and Nemesis System <sup><a href="#note-19">[19]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/10967) |
-| 10 | Improved Wanted System <sup><a href="#note-4">[4]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/11343) |
+| 09 | enRAGE: Living World and Nemesis System <sup><a href="#note-18">[18]</a></sup><sup><a href="#note-14">[14]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/10967) |
+| 10 | Improved Wanted System <sup><a href="#note-4">[4]</a></sup><sup><a href="#note-14">[14]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/11343) |
 
 ## 03 | Crime, Money, Business & Activities
 
 | # | Mod | Download |
 |---:|---|---|
-| 01 | Banks of the West: Bank Robberies and Death Rebalance <sup><a href="#note-4">[4]</a></sup><sup><a href="#note-5">[5]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/7289) |
-| 02 | Buyable Properties <sup><a href="#note-5">[5]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/820) |
+| 01 | Banks of the West: Bank Robberies and Death Rebalance <sup><a href="#note-4">[4]</a></sup><sup><a href="#note-5">[5]</a></sup><sup><a href="#note-14">[14]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/7289) |
+| 02 | Buyable Properties <sup><a href="#note-5">[5]</a></sup><sup><a href="#note-14">[14]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/820) |
 | 03 | Selling Guns | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/245) |
-| 04 | Jobs Mod <sup><a href="#note-22">[22]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1183) |
+| 04 | Jobs Mod <sup><a href="#note-21">[21]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1183) |
 | 05 | RDR: Contracts <sup><a href="#note-4">[4]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/421) |
 | 06 | Harlots | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/3822) |
 | 07 | Casual Hookups | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/7608) |
 | 08 | Love Story | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/3908) |
 | 09 | TieYourLasso: Hangman Edition | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/197) |
 | 10 | Western Invest + Stew Pot <sup><a href="#note-5">[5]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/11044) |
-| 11 | Ranching <sup><a href="#note-5">[5]</a></sup><sup><a href="#note-7">[7]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/10268) |
-| 12 | Hunting Service <sup><a href="#note-7">[7]</a></sup><sup><a href="#note-22">[22]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12025) |
-| 13 | HeartLand Ranch <sup><a href="#note-13">[13]</a></sup><sup><a href="#note-16">[16]</a></sup><sup><a href="#note-17">[17]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/11385) |
-| 14 | Ultimate Hunting Camp Overhaul <sup><a href="#note-8">[8]</a></sup><sup><a href="#note-7">[7]</a></sup><sup><a href="#note-17">[17]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/10807) |
+| 11 | Ranching <sup><a href="#note-5">[5]</a></sup><sup><a href="#note-7">[7]</a></sup><sup><a href="#note-14">[14]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/10268) |
+| 12 | Hunting Service <sup><a href="#note-7">[7]</a></sup><sup><a href="#note-21">[21]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12025) |
+| 13 | Ultimate Hunting Camp Overhaul <sup><a href="#note-8">[8]</a></sup><sup><a href="#note-7">[7]</a></sup><sup><a href="#note-16">[16]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/10807) |
 
 ## 04 | Companions, Horses & Transportation
 
 | # | Mod | Download |
 |---:|---|---|
-| 01 | Dog Companion <sup><a href="#note-21">[21]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/725) |
-| 02 | Companion System <sup><a href="#note-21">[21]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1065) |
-| 03 | Ultimate Wagon: Balloon: Garages: Jobs Overhaul <sup><a href="#note-7">[7]</a></sup><sup><a href="#note-8">[8]</a></sup><sup><a href="#note-17">[17]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/7264) |
+| 01 | Dog Companion <sup><a href="#note-20">[20]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/725) |
+| 02 | Companion System <sup><a href="#note-20">[20]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1065) |
+| 03 | Ultimate Wagon: Balloon: Garages: Jobs Overhaul <sup><a href="#note-7">[7]</a></sup><sup><a href="#note-8">[8]</a></sup><sup><a href="#note-16">[16]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/7264) |
 | 04 | Horse Overhaul Mod <sup><a href="#note-6">[6]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/2607) |
 | 05 | Horse Eye Draw Distance Fix | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/5607) |
 | 06 | Ridgewood Horse Fence | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/7815) |
 | 07 | Instant Travel | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/331) |
 | 08 | Trains Restored <sup><a href="#note-9">[9]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/11325) |
-| 09 | Unbridled <sup><a href="#note-6">[6]</a></sup><sup><a href="#note-16">[16]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12456) |
+| 09 | Unbridled <sup><a href="#note-6">[6]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12456) |
 
 ## 05 | World, Maps & Immersion
 
@@ -127,26 +127,24 @@ The remaining bundles are arranged in a practical order. Skip any category you d
 |---:|---|---|
 | 01 | Custom Gang Mod | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1240) |
 | 02 | Cabin at the Lake | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/6705) |
-| 03 | Nuevo Paraíso: The Forgotten Frontier | [Open mod page](https://archive.org/details/nuevo-paraiso-the-forgotten-frontier) |
-| 04 | Red Dead Presence <sup><a href="#note-15">[15]</a></sup><sup><a href="#note-19">[19]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/3268) |
-| 05 | Random Events Mod (REM) <sup><a href="#note-15">[15]</a></sup><sup><a href="#note-16">[16]</a></sup><sup><a href="#note-19">[19]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/9379) |
-| 06 | Cowboy Radio <sup><a href="#note-15">[15]</a></sup><sup><a href="#note-16">[16]</a></sup><sup><a href="#note-24">[24]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/11288) |
+| 03 | Nuevo Paraíso: The Forgotten Frontier <sup><a href="#note-24">[24]</a></sup> | [Archived project files](https://archive.org/details/nuevo-paraiso-the-forgotten-frontier) |
+| 04 | Red Dead Presence <sup><a href="#note-14">[14]</a></sup><sup><a href="#note-18">[18]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/3268) |
+| 05 | Random Events Mod (REM) <sup><a href="#note-14">[14]</a></sup><sup><a href="#note-15">[15]</a></sup><sup><a href="#note-18">[18]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/9379) |
 
 ## 06 | Navigation & Interface
 
 | # | Mod | Download |
 |---:|---|---|
-| 01 | Useful Radar: Improved Waypoint System <sup><a href="#note-10">[10]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12304) |
+| 01 | Useful Radar: Improved Waypoint System <sup><a href="#note-23">[23]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12304) |
 
 ## 07 | Performance, Fixes & Utilities
 
 | # | Mod | Download |
 |---:|---|---|
-| 01 | Graphical Issues Fixes <sup><a href="#note-12">[12]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/3728) |
-| 02 | Engine Fix and Improvements: Stutter Begone <sup><a href="#note-12">[12]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12140) |
-| 03 | Graphics.ytd Crash Fix <sup><a href="#note-12">[12]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/5250) |
-| 04 | Keyboard Input Lag Fix <sup><a href="#note-12">[12]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/4490) |
-| 05 | Periodic 5-Second Stutter Fix <sup><a href="#note-12">[12]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12327) |
+| 01 | Graphical Issues Fixes <sup><a href="#note-11">[11]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/3728) |
+| 02 | Engine Fix and Improvements: Stutter Begone <sup><a href="#note-11">[11]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12140) |
+| 03 | Graphics.ytd Crash Fix <sup><a href="#note-11">[11]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/5250) |
+| 04 | Keyboard Input Lag Fix <sup><a href="#note-11">[11]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/4490) |
 
 ## Optional Overhauls
 
@@ -154,9 +152,9 @@ These are kept outside the main collection because they make larger changes to s
 
 | # | Mod | Download |
 |---:|---|---|
-| 01 | [RDR2 Care Overhaul: Player and Horse Care](https://www.nexusmods.com/reddeadredemption2/mods/10576) <sup><a href="#note-23">[23]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/10576) |
+| 01 | [RDR2 Care Overhaul: Player and Horse Care](https://www.nexusmods.com/reddeadredemption2/mods/10576) <sup><a href="#note-22">[22]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/10576) |
 | 02 | 1899 Economy Overhaul | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/9116) |
-| 03 | T.W.O.: True Wildlife Overhaul <sup><a href="#note-14">[14]</a></sup><sup><a href="#note-15">[15]</a></sup><sup><a href="#note-16">[16]</a></sup><sup><a href="#note-17">[17]</a></sup><sup><a href="#note-23">[23]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/8215) |
+| 03 | T.W.O.: True Wildlife Overhaul <sup><a href="#note-13">[13]</a></sup><sup><a href="#note-14">[14]</a></sup><sup><a href="#note-15">[15]</a></sup><sup><a href="#note-16">[16]</a></sup><sup><a href="#note-22">[22]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/8215) |
 
 ## Mod Managers
 
@@ -165,7 +163,32 @@ These tools help install, organise, and remove mods. They are not gameplay mods 
 | # | Utility | Download |
 |---:|---|---|
 | 01 | CLEAN: Mod Remover and Holster | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/8084) |
-| 02 | Sir Joseph's Fancy RDR2 Mod Manager | No verified download link |
+| 02 | Sir Joseph's Fancy RDR2 Mod Manager | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/10762) |
+
+## Post-install work
+
+Do these steps after copying the files. Back up your INIs, saves and mod-owned data before changing anything.
+
+### Configuration
+
+- **Banks of the West:** open `BankRobberyLawBridge.ini` and set `DisableBanking = 1`. This turns off its teller deposit/withdrawal system while keeping bank robberies and law mechanics active. **Western Invest + Stew Pot** is the collection's single banking interface.
+- **Masked (Bounty and Honor):** in `Masked.ini`, set `Enabled=0` under `[HonorDisplay]`. This hides the numeric honor readout only. Leave the bounty and honor systems enabled so masked bounty protection and honor protection continue working.
+- **Rededrunk's Ultimate Combat Overhaul:** install the separate **AI Base** optional file instead of the normal main package. **Do not install both.** AI Base focuses on enemy AI behaviour and avoids the main package's player-side combat changes.
+
+### File placement and load order
+
+- **The Forgotten Frontier + Trains Restored:** remove `=MexicoTrains=.asi` from the RDR2 root folder and `lml\RidingTheRails` from the LML folder so Trains Restored controls the train files. Back up your save first because some railway progression can persist.
+- **LML folder structure:** keep multi-part mods inside their named LML folders, with their `install.xml` files intact. For example, keep `lml\companion_system` and `lml\crime_law` as complete subfolders; do not scatter their contents into `lml\stream`.
+- **LML priority:** place **Crime and Law Rebalance and Enhancement** (`crime_law`) below **Rededrunk's Ultimate Combat Overhaul - AI Base** in LML Mod Manager. In this tested setup, that lets its `crimeinformation.meta` and `combatbehaviour.meta` take priority.
+- **Stutter fix:** keep **Engine Fix and Improvements: Stutter Begone** as the selected workaround. The standalone **Periodic 5-Second Stutter Fix** is not included; do not add it alongside Engine Fix's `CacheNetworkStateQueries` workaround.
+
+### Gameplay and save notes
+
+- **Chapter 1 / Colter:** some free-roam scripts are gated during the prologue. Companion System's recruit prompt unlocks at Horseshoe Overlook in Chapter 2, and Improved Wanted System's free-roam wanted/bounty hooks may also be unavailable in Chapter 1. This is a progression gate, not necessarily a broken install.
+- **UHCO + Ultimate Wagon:** the two mods use separate data systems and can coexist. Before donating a hunted carcass to Cripps, unload it from an Ultimate Wagon onto your horse or into your hands. Do not start a UHCO delivery mission while using a claimed Ultimate Wagon.
+- **Back up mod data:** keep copies of `UHO.dat`, Ultimate Wagon data and Banks of the West data files before updates or removal. Banks of the West can create `.cooldowns.dat` and `.txlog.dat`. If UHCO does not generate `UHO.dat`, follow the author's troubleshooting instructions, which may require running both `RDR2.exe` and `PlayRDR2.exe` as administrator.
+
+The optional `system.xml` preset is not part of this release yet. If it is added later, treat it as a starting point rather than a universal performance fix. Back up your existing file and review resolution, refresh rate, HDR and graphics API settings before using it.
 
 ## Notes
 
@@ -175,55 +198,127 @@ These notes separate confirmed requirements and documented incompatibilities fro
 
 <a id="note-1"></a>
 
-**[1] Script Hook foundation and .NET extension.** Script Hook RDR2 is the base runtime for ASI mods and requires an ASI loader; choose the base-hook version your mods support, and remember that the game must be in Story Mode. ScriptHookRDR2DotNet V2 is an additional .NET scripting extension—not a replacement for the base hook—and requires Alexander Blade's C++ Script Hook plus the dependencies listed by its current release.<a id="note-2"></a>
+**[1] Script Hook foundation and .NET extension.** Script Hook RDR2 is the base runtime for ASI mods and requires an ASI loader; choose the base-hook version your mods support, and remember that the game must be in Story Mode. ScriptHookRDR2DotNet V2 is an additional .NET scripting extension, not a replacement for the base hook, and requires Alexander Blade's C++ Script Hook plus the dependencies listed by its current release.
 
-**[2] Red Dead Offline and WhyEm's DLC.** Install Red Dead Offline first, then the **WhyEm's DLC: Red Dead Offline Edition** variant, following the current LML priority instructions. Use only one WhyEm edition (Standard, Enhanced or RDO), and install the separate online-content unlocker described in [18].<a id="note-3"></a>
+<a id="note-2"></a>
 
-**[3] Rededrunk's Ultimate Combat Overhaul.** The main release requires LML and Script Hook RDR2 V2; do not install its optional AI Base file alongside the main overhaul. Remove `playerspecialabilities.ymt` if you want to preserve vanilla Dead Eye slow motion, and review the mod's other combat and HUD changes before installing.<a id="note-4"></a>
+**[2] Red Dead Offline and WhyEm's DLC.** Install Red Dead Offline first, then the **WhyEm's DLC: Red Dead Offline Edition** variant, following the current LML priority instructions. Use only one WhyEm edition (Standard, Enhanced or RDO), and install the separate online-content unlocker described in [18].
 
-**[4] Law, bounty and wanted-system interaction.** Crime and Law Rebalance, Improved Wanted System, Masked, Banks of the West and RDR: Contracts affect different parts of crime and law, with no blanket conflict confirmed. Test witnesses, masked identity, bounties, wanted posters and bank robberies separately; the Contracts hanging bonus requires TieYourLasso 3.2.0 or newer.<a id="note-5"></a>
+<a id="note-3"></a>
 
-**[5] Business, property and economy systems.** The collection contains several separate money, property and delivery systems; Western Invest and Banks of the West use distinct banking layers, and Banks of the West can disable its banking through `DisableBanking` in its INI. Buyable Properties is a Ranching dependency, while Ranching's runtime instructions are inconsistent—check its current page—and the optional 1899 Economy Overhaul broadly changes prices and payouts.<a id="note-6"></a>
+> [!WARNING]
+> Install AI Base only. Do not combine it with the main combat overhaul.
 
-**[6] Horse-system interaction.** Horse Overhaul Mod, Unbridled, optional RDR2 Care Overhaul and HeartLand Ranch affect overlapping horse appearance, stats, behaviour or care, but no blanket incompatibility is confirmed. Test coats, tack, commands, ranch horses and care systems individually, especially if T.W.O. is also enabled.<a id="note-7"></a>
+**[3] Rededrunk's Ultimate Combat Overhaul.** Install the separate **AI Base** optional file instead of the main package, and never mix the two. It focuses on enemy AI behaviour and avoids the main package's player-side combat changes; check the AI Base file page for its exact requirements.
 
-**[7] Hunting, animal handoffs and deliveries.** Hunting Service, Ranching, HeartLand Ranch, UHCO, Jobs Mod and Ultimate Wagon may all handle animal transport, processing or delivery, so check for duplicated or missing carcasses, pelts and cargo. UHCO v1.2 supports horse-cargo integrations, and Hunting Service's pending hunts/contracts are lost if its mod is removed.<a id="note-8"></a>
+<a id="note-4"></a>
 
-**[8] Ultimate Hunting Camp Overhaul (UHCO).** UHCO v1.2 adds an upgradable hunting camp, vendors, processing, cooking, deliveries and legendary-animal missions; it also creates the progression file `UHO.dat`, which should be backed up. Its current install text asks for Script Hook V2 while an earlier changelog mentions Alexander Blade's hook, so treat runtime compatibility as unverified until tested.<a id="note-9"></a>
+**[4] Law, bounty and wanted-system interaction.** Crime and Law Rebalance, Improved Wanted System, Masked, Banks of the West and RDR: Contracts affect different parts of crime and law, with no blanket conflict confirmed. Test witnesses, masked identity, bounties, wanted posters and bank robberies separately. The numeric honor readout in Masked is disabled in this pack; see note [12]. The Contracts hanging bonus requires TieYourLasso 3.2.0 or newer.
 
-**[9] Trains Restored and The Forgotten Frontier.** Trains Restored conflicts with The Forgotten Frontier's Mexico train files; remove `=MexicoTrains=.asi` and `lml/RidingTheRails` as instructed by the train mod's author. Back up your save first, as its early Central Union railway access can remain in the save after uninstalling.<a id="note-10"></a>
+<a id="note-5"></a>
 
-**[10] Useful Radar.** Useful Radar requires Script Hook and an ASI loader, and is designed around base-game map markers. Markers added by other mods may not appear.<a id="note-11"></a>
+> [!IMPORTANT]
+> Western Invest is the only banking interface in this pack.
 
-**[11] Kill Yourself 2.1.** Install `KillYourself.asi` and its INI in the game root; it requires Script Hook V2 and an ASI loader, not LML. Its default T key conflicts with Take NPCs Hostage's double-tap T, so rebind one of them before using both.<a id="note-12"></a>
+**[5] Business, property and economy systems.** Western Invest + Stew Pot is the pack's single banking interface. Set `DisableBanking = 1` in `BankRobberyLawBridge.ini` to disable Banks of the West teller deposits and withdrawals while keeping its robberies and law mechanics active. Buyable Properties is a Ranching dependency, while Ranching's runtime instructions are inconsistent, so check its current page. The optional 1899 Economy Overhaul broadly changes prices and payouts.
 
-**[12] Performance and crash fixes.** Do not run Engine Fix's `CacheNetworkStateQueries` workaround and the standalone Periodic 5-Second Stutter Fix together; use one, with Engine Fix's built-in cache the simpler default. Keyboard Input Lag Fix addresses a separate Social Club 2.3.3.1 issue, while the other fixes target graphics or stability problems—add them individually and roll back anything that worsens stability.<a id="note-13"></a>
+<a id="note-6"></a>
 
-**[13] HeartLand Ranch.** HeartLand Ranch adds ranch management, livestock, crops, staff, businesses and horse breeding; it uses Script Hook plus an ASI loader and defaults to F6 for its menu. Back up `HeartlandsRanch.save` and its `.bak` file before updates or removal, and remember that ranch horses are separate from the game's stable list.<a id="note-14"></a>
+**[6] Horse-system interaction.** Horse Overhaul Mod, Unbridled and optional RDR2 Care Overhaul affect overlapping horse appearance, stats, behaviour or care, but no blanket incompatibility is confirmed. Test coats, tack, commands and care systems individually, especially if T.W.O. is also enabled.
 
-**[14] T.W.O.: True Wildlife Overhaul (optional).** Current version 2.3 is installed as a `.cs` script in the game's `scripts` folder and must not be combined with another mod that changes animal spawning; set `SecondsPerGameMinute = 0` if another mod controls the clock. Its current controls are F4 (journal) and F6 (toggle), both configurable, but its published requirements conflict with an older readme—follow the current 2.3 page and verify the .NET loader setup.<a id="note-15"></a>
+<a id="note-7"></a>
 
-**[15] Script Hook runtime matrix.** Several mods explicitly require the V2 base hook, others document Alexander Blade's original hook, and some support either; check each mod's current requirements rather than assuming one runtime works for the entire pack. ScriptHookRDR2DotNet V2 is a separate extension, not a competing base runtime, and the original hook has only been user-tested here with Rampage.<a id="note-16"></a>
+**[7] Hunting, animal handoffs and deliveries.** Hunting Service, Ranching, UHCO, Jobs Mod and Ultimate Wagon may all handle animal transport, processing or delivery, so check for duplicated or missing carcasses, pelts and cargo. UHCO v1.2 supports horse-cargo integrations, and Hunting Service's pending hunts/contracts are lost if its mod is removed.
 
-**[16] Default keybind audit.** The main known collisions are T (Kill Yourself, Take NPCs Hostage and Cowboy Radio) and F6 (HeartLand Ranch and T.W.O.); enRAGE also uses T for a telegraph-clerk interaction. Rebind overlapping controls in the relevant INI files and check each mod's prompts before play.<a id="note-17"></a>
+<a id="note-8"></a>
 
-**[17] Separate save/configuration data.** Back up mod-owned files before updating, changing runtimes or uninstalling; examples include `HeartlandsRanch.save`, `UHO.dat`, Ultimate Wagon data and Banks of the West data files. Removing a mod does not necessarily remove or safely migrate its saved data, and Trains Restored can leave a progression change in the game save.<a id="note-18"></a>
+**[8] Ultimate Hunting Camp Overhaul (UHCO).** UHCO v1.2 adds an upgradable hunting camp, vendors, processing, cooking, deliveries and legendary-animal missions; it also creates the progression file `UHO.dat`, which should be backed up. Its current install text asks for Script Hook V2 while an earlier changelog mentions Alexander Blade's hook, so treat runtime compatibility as unverified until tested.
 
-**[18] Online-content unlocker: use one.** Sir Joseph's Enhanced Online Content Unlocker is the selected unlocker; remove other unlocker packages such as LML OCU, LITE/Better LITE or an unlocker `version.dll` before installing it. Do not confuse an unlocker `version.dll` with a separate ASI-loader `version.dll`, and do not install Gun Tricks' optional unlocker files on top of Sir Joseph's OCU.<a id="note-19"></a>
+<a id="note-9"></a>
 
-**[19] Ambient events and living-world scripts.** enRAGE is marked Early Access, while Random Events Mod adds encounters and requires Script Hook V2; test their event frequency, NPC/animal spawns and mission suppression together. Red Dead Presence only displays activity through Discord Rich Presence and does not add world events.<a id="note-20"></a>
+> [!WARNING]
+> Remove the conflicting Mexico train files before using Trains Restored. Back up your save first.
 
-**[20] A.E.M.: Authentic Euphoria Motions.** A.E.M. replaces `physicstasks.ymt` and is incompatible with other Euphoria mods that replace that same file. Do not assume it conflicts with other combat mods unless their installed files also modify `physicstasks.ymt`.<a id="note-21"></a>
+**[9] Trains Restored and The Forgotten Frontier.** Trains Restored conflicts with The Forgotten Frontier's Mexico train files; remove `=MexicoTrains=.asi` and `lml/RidingTheRails` as instructed by the train mod's author. Back up your save first, as its early Central Union railway access can remain in the save after uninstalling.
 
-**[21] Companion and NPC-interaction scripts.** Dog Companion, Companion System and Custom Gang Mod affect followers, while Drag NPCs, Take NPCs Hostage and Kill Children change NPC interactions; no direct file conflict is confirmed. Test follower limits, commands, mission restrictions and NPC despawning, and avoid adding a second body-drag mod targeting the same entities.<a id="note-22"></a>
+<a id="note-10"></a>
 
-**[22] Station and post-office interaction prompts.** Hunting Service and Jobs Mod both add interactions around station clerks or postmasters, so their prompts may need testing but are not a confirmed conflict. If Hunting Service's prompt disappears, check its INI/log and test without other clerk-interaction scripts.<a id="note-23"></a>
+**[10] Kill Yourself 2.1.** Install `KillYourself.asi` and its INI in the game root; it requires Script Hook V2 and an ASI loader, not LML. Its default T key conflicts with Take NPCs Hostage's double-tap T, so rebind one of them before using both.
 
-**[23] Optional overhauls.** RDR2 Care Overhaul adds player/horse needs and camp systems, 1899 Economy Overhaul broadly changes prices and payouts, and T.W.O. changes wildlife behaviour and spawning. Add them separately and test their overlap with the main collection's horse, economy, hunting and camp systems.<a id="note-24"></a>
+<a id="note-11"></a>
 
-**[24] Cowboy Radio.** Cowboy Radio requires Script Hook RDR2 V2, ScriptHookRDR2DotNet V2, LML and an ASI loader; copy its install-folder contents beside `RDR2.exe` and put your MP3s in the three `Cowboy Radio\Station` folders. Hold T for the radio wheel (Enter skips tracks; mouse buttons adjust volume), change controls in `CowboyRadio.ini`, and set `media_player_mode = true` for on-foot use—its T key overlaps with other mods, and the author describes it as non-lore-friendly.
+> [!IMPORTANT]
+> Do not install the standalone Periodic 5-Second Stutter Fix alongside Engine Fix.
+
+**[11] Performance and crash fixes.** This pack uses Engine Fix and Improvements as its selected stutter workaround. The standalone Periodic 5-Second Stutter Fix is excluded; do not add it alongside Engine Fix's `CacheNetworkStateQueries` workaround. Keyboard Input Lag Fix addresses a separate Social Club 2.3.3.1 issue, while the other fixes target graphics or stability problems. Add them individually and roll back anything that worsens stability.
+
+<a id="note-12"></a>
+
+> [!TIP]
+> Disable only the numeric display. Keep the bounty and honor systems enabled.
+
+**[12] Masked honor display.** In `Masked.ini`, set `Enabled=0` under `[HonorDisplay]` to hide the optional numeric honor readout. This does not disable masked bounty protection or the honor-freeze system; leave their own settings unchanged.
+
+<a id="note-13"></a>
+
+> [!WARNING]
+> Do not combine T.W.O. with another mod that changes animal spawning.
+
+**[13] T.W.O.: True Wildlife Overhaul (optional).** Current version 2.3 is installed as a `.cs` script in the game's `scripts` folder and must not be combined with another mod that changes animal spawning; set `SecondsPerGameMinute = 0` if another mod controls the clock. Its current controls are F4 (journal) and F6 (toggle), both configurable, but its published requirements conflict with an older readme. Follow the current 2.3 page and verify the .NET loader setup.
+
+<a id="note-14"></a>
+
+**[14] Script Hook runtime matrix.** Several mods explicitly require the V2 base hook, others document Alexander Blade's original hook, and some support either; check each mod's current requirements rather than assuming one runtime works for the entire pack. ScriptHookRDR2DotNet V2 is a separate extension, not a competing base runtime, and the original hook has only been user-tested here with Rampage.
+
+<a id="note-15"></a>
+
+**[15] Default keybind audit.** Kill Yourself and Take NPCs Hostage both use T, while enRAGE also uses T for its telegraph-clerk interaction. Optional T.W.O. uses F6, which is also the vanilla Photo Mode key on the documented keyboard layout. Useful Radar uses the game's radar-mode binding and has G/M/N options while active; see note [23].
+
+<a id="note-16"></a>
+
+**[16] Separate save/configuration data.** Back up mod-owned files before updating, changing runtimes or uninstalling; examples include `UHO.dat`, Ultimate Wagon data and Banks of the West data files. Removing a mod does not necessarily remove or safely migrate its saved data, and Trains Restored can leave a progression change in the game save.
+
+<a id="note-17"></a>
+
+> [!IMPORTANT]
+> Install only one online-content unlocker.
+
+**[17] Online-content unlocker: use one.** Sir Joseph's Enhanced Online Content Unlocker is the selected unlocker; remove other unlocker packages such as LML OCU, LITE/Better LITE or an unlocker `version.dll` before installing it. Do not confuse an unlocker `version.dll` with a separate ASI-loader `version.dll`, and do not install Gun Tricks' optional unlocker files on top of Sir Joseph's OCU.
+
+<a id="note-18"></a>
+
+**[18] Ambient events and living-world scripts.** enRAGE is marked Early Access, while Random Events Mod adds encounters and requires Script Hook V2; test their event frequency, NPC/animal spawns and mission suppression together. Red Dead Presence only displays activity through Discord Rich Presence and does not add world events.
+
+<a id="note-19"></a>
+
+**[19] A.E.M.: Authentic Euphoria Motions.** A.E.M. replaces `physicstasks.ymt` and is incompatible with other Euphoria mods that replace that same file. Do not assume it conflicts with other combat mods unless their installed files also modify `physicstasks.ymt`.
+
+<a id="note-20"></a>
+
+**[20] Companion and NPC-interaction scripts.** Dog Companion, Companion System and Custom Gang Mod affect followers, while Drag NPCs, Take NPCs Hostage and Kill Children change NPC interactions; no direct file conflict is confirmed. Test follower limits, commands, mission restrictions and NPC despawning, and avoid adding a second body-drag mod targeting the same entities.
+
+<a id="note-21"></a>
+
+**[21] Station and post-office interaction prompts.** Hunting Service and Jobs Mod both add interactions around station clerks or postmasters, so their prompts may need testing but are not a confirmed conflict. If Hunting Service's prompt disappears, check its INI/log and test without other clerk-interaction scripts.
+
+<a id="note-22"></a>
+
+**[22] Optional overhauls.** RDR2 Care Overhaul adds player/horse needs and camp systems, 1899 Economy Overhaul broadly changes prices and payouts, and T.W.O. changes wildlife behaviour and spawning. Add them separately and test their overlap with the main collection's horse, economy, hunting and camp systems.
+
+<a id="note-23"></a>
+
+**[23] Useful Radar: Improved Waypoint System.** Useful Radar adds configurable waypoint and map-marker display options. Hold the game’s **Radar - Show Info (Tap) / Change Radar Mode (Hold)** binding (default **Alt**) to enter Radar Mode. While it is open, **G** shows the options, **M** toggles Minimal Mode and **N** toggles Always Show; the main radar key is changed in the game’s Controls settings, while display options are saved in `UsefulRadar.ini`. Version 1.1.1 also lists a fix for performance issues reported in earlier builds.
+
+<a id="note-24"></a>
+
+> [!WARNING]
+> The original Nexus listing was removed after a rights-holder notice. The current archive link is not an official creator-hosted download.
+
+**[24] Nuevo Paraíso: The Forgotten Frontier archive status.** The original Nexus listing was removed after a rights-holder notice, and the link in this repository points to an archive copy rather than an active creator-hosted page. Verify the source and current permissions before downloading or sharing it; this collection does not host the files or grant redistribution rights.
 
 ## Replaced and Removed Entries
+
+The entries below are not part of the current release.
 
 | Previous entry | Current decision |
 |---|---|
@@ -238,14 +333,17 @@ These notes separate confirmed requirements and documented incompatibilities fro
 | Fish Farm | Replaced by Ultimate Hunting Camp Overhaul. |
 | The Roping Mod: Well Easy Way Out | Replaced by Kill Yourself 2.1. |
 | `version.dll` from Lenny Trainer | Deleted and intentionally excluded; do not confuse an online-unlocker version.dll with a standalone ASI-loader version.dll. |
+| HeartLand Ranch | Removed from this release after testing; its intrusive menu behaviour and frequent appearance did not fit the collection's immersion goals. |
+| Cowboy Radio | Removed after testing identified it as the source of the reported issue; external music playback is the preferred option. |
+| Periodic 5-Second Stutter Fix | Excluded because Engine Fix and Improvements is the selected stutter workaround. |
 
 ## Before you install
 - Back up the game folder, saves and mod configuration files before installing.
 - Follow each mod’s own installation instructions; the URL table is a quick-launch index, not a substitute for its requirements page.
 - Install in small batches and launch Story Mode after each bundle.
 - Keep track of the exact versions you install.
-- Choose one base Script Hook runtime (original Alexander Blade or the V2 base hook) according to the requirements of the mods you install; follow note [15]. ScriptHookRDR2DotNet V2 is an additional .NET scripting extension, not a competing base runtime and not a replacement for either base hook.
-- Use only one online-content unlocker; see note [18].
+- Choose one base Script Hook runtime (original Alexander Blade or the V2 base hook) according to the requirements of the mods you install; follow note [14]. ScriptHookRDR2DotNet V2 is an additional .NET scripting extension, not a competing base runtime and not a replacement for either base hook.
+- Use only one online-content unlocker; see note [17].
 
 ---
 
