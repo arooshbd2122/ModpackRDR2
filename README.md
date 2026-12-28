@@ -18,17 +18,25 @@
 10. [Mod Managers](#mod-managers)
 11. [Notes](#notes)
 12. [Replaced and Removed Entries](#replaced-and-removed-entries)
+13. [Complete Mod Index](mod-index.md)
+14. [Legal, Credits & Permissions](legal.md)
 
 ---
 
 ## How to use this collection
+
+**Repository documents**
+
+- [Complete Mod Index](mod-index.md): every mod in one ordered table.
+- [Legal, Credits & Permissions](legal.md): creator attribution, ownership, and redistribution policy.
+
 
 > [!NOTE]
 > This collection is not limited to Nexus Mods. Each link points to the mod's actual hosting page, which may be Nexus Mods, RDR2Mods.com, or another site.
 
 **Collection overview**
 
-- **Main collection:** 56 mods
+- **Main collection:** 57 mods
 - **Optional overhauls:** 2
 - **Mod-management utilities:** 2
 
@@ -91,6 +99,7 @@ The remaining bundles are arranged in a practical order. Skip any category you d
 | 10 | Western Invest + Stew Pot <sup><a href="#note-4">[4]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/11044) |
 | 11 | Ranching <sup><a href="#note-4">[4]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/10268) |
 | 12 | Hunting Service <sup><a href="#note-4">[4]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12025) |
+| 13 | HeartLand Ranch <sup><a href="#note-12">[12]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/11385) |
 
 ## 04 | Companions, Horses & Transportation
 
@@ -203,6 +212,10 @@ The numbered references below explain compatibility considerations, configuratio
 <a id="note-11"></a>
 
 **[11] Performance fixes.** Test the performance and crash fixes in small batches. If instability appears, isolate each mod rather than assuming every fix is necessary.
+
+<a id="note-12"></a>
+
+**[12] HeartLand Ranch.** Adds a separate ranch-management system with livestock, breeding, crop farming, staff, businesses, construction and ranch progression. The author states that it does not replace game files and works alongside other Script Hook mods. It uses Script Hook RDR2 with its ASI Loader. No specific hard conflict with this collection is documented, but test it alongside Ranching and the other property and horse systems before treating the combination as confirmed. Ranch progress is stored separately in `HeartlandsRanch.save`; back it up before uninstalling or troubleshooting.
 
 ## Replaced and Removed Entries
 
