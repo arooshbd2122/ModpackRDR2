@@ -48,7 +48,7 @@
     <waterReflectionQuality>kSettingLevel_Low</waterReflectionQuality>
     <waterSimulationQuality value="0" />
     <waterLightingQuality>kSettingLevel_Low</waterLightingQuality>
-    <furDisplayQuality>kSettingLevel_Low</furDisplayQuality>
+    <furDisplayQuality>kSettingLevel_Medium</furDisplayQuality>
     <maxTexUpgradesPerFrame value="5" />
     <shadowGrassShadows>kSettingLevel_Low</shadowGrassShadows>
     <shadowParticleShadows value="false" />
