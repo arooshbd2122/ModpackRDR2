@@ -38,7 +38,7 @@
     <API>kSettingAPI_Vulkan</API>
     <locked value="false" />
     <asyncComputeEnabled value="false" />
-    <transferQueuesEnabled value="false" />
+    <transferQueuesEnabled value="true" />
     <shadowSoftShadows>kSettingLevel_Low</shadowSoftShadows>
     <motionBlur value="false" />
     <motionBlurLimit value="8.000000" />
@@ -77,7 +77,7 @@
     <scalingMode>kSettingScale_Mode2o3</scalingMode>
     <reflectionMSAA value="0" />
     <lodScale value="0.750000" />
-    <grassLod value="0.500000" />
+    <grassLod value="0.750000" />
     <pedLodBias value="0.000000" />
     <vehicleLodBias value="0.000000" />
     <sharpenIntensity value="0.000000" />
@@ -91,9 +91,9 @@
     <resolutionIndex value="1" />
     <screenWidth value="1280" />
     <screenHeight value="720" />
-    <resolutionIndexWindowed value="6" />
-    <screenWidthWindowed value="1920" />
-    <screenHeightWindowed value="1080" />
+    <resolutionIndexWindowed value="4" />
+    <screenWidthWindowed value="1600" />
+    <screenHeightWindowed value="900" />
     <refreshRateIndex value="1" />
     <refreshRateNumerator value="60" />
     <refreshRateDenominator value="1" />
