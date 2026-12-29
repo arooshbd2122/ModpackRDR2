@@ -12,15 +12,14 @@
 4. [03 | Crime, Money, Business & Activities](#03-crime-money-business-activities)
 5. [04 | Companions, Horses & Transportation](#04-companions-horses-transportation)
 6. [05 | World, Maps & Immersion](#05-world-maps-immersion)
-7. [06 | Navigation & Interface](#06-navigation-interface)
-8. [07 | Performance, Fixes & Utilities](#07-performance-fixes-utilities)
-9. [Optional Overhauls](#optional-overhauls)
-10. [Mod Managers](#mod-managers)
-11. [Post-install work](#post-install-work)
-12. [Notes](#notes)
-13. [Replaced and Removed Entries](#replaced-and-removed-entries)
-14. [Complete Mod Index](mod-index.md)
-15. [Legal, Credits & Permissions](legal.md)
+7. [06 | Performance, Fixes & Utilities](#06-performance-fixes-utilities)
+8. [Optional Overhauls](#optional-overhauls)
+9. [Mod Managers](#mod-managers)
+10. [Post-install work](#post-install-work)
+11. [Notes](#notes)
+12. [Replaced and Removed Entries](#replaced-and-removed-entries)
+13. [Complete Mod Index](mod-index.md)
+14. [Legal, Credits & Permissions](legal.md)
 
 ---
 
@@ -38,7 +37,7 @@
 
 **Collection overview**
 
-- **Main collection:** 56 entries across eight categories, including runtimes, loaders, gameplay mods and supporting fixes
+- **Main collection:** 54 entries across seven categories, including runtimes, loaders, gameplay mods and supporting fixes
 - **Optional overhauls:** 3
 - **Mod-management utilities:** 2
 
@@ -118,8 +117,7 @@ The remaining bundles are arranged in a practical order. Skip any category you d
 | 05 | Horse Eye Draw Distance Fix | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/5607) |
 | 06 | Ridgewood Horse Fence | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/7815) |
 | 07 | Instant Travel | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/331) |
-| 08 | Trains Restored <sup><a href="#note-9">[9]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/11325) |
-| 09 | Unbridled <sup><a href="#note-6">[6]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12456) |
+| 08 | Unbridled <sup><a href="#note-6">[6]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12456) |
 
 ## 05 | World, Maps & Immersion
 
@@ -131,13 +129,7 @@ The remaining bundles are arranged in a practical order. Skip any category you d
 | 04 | Red Dead Presence <sup><a href="#note-14">[14]</a></sup><sup><a href="#note-18">[18]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/3268) |
 | 05 | Random Events Mod (REM) <sup><a href="#note-14">[14]</a></sup><sup><a href="#note-15">[15]</a></sup><sup><a href="#note-18">[18]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/9379) |
 
-## 06 | Navigation & Interface
-
-| # | Mod | Download |
-|---:|---|---|
-| 01 | Useful Radar: Improved Waypoint System <sup><a href="#note-23">[23]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12304) |
-
-## 07 | Performance, Fixes & Utilities
+## 06 | Performance, Fixes & Utilities
 
 | # | Mod | Download |
 |---:|---|---|
@@ -177,7 +169,6 @@ Apply these configuration changes, file cleanups and load-order adjustments afte
 
 ### 2. Required file deletions and exclusions
 
-- **The Forgotten Frontier (`05 | #03`) + Trains Restored (`04 | #08`) compatibility:** delete `=MexicoTrains=.asi` from the RDR2 root directory and delete `lml\RidingTheRails` from your `lml` folder. This prevents the Mexico train files from conflicting with **Trains Restored**. Back up your save first, as some railway progression may persist in the save.
 - **Periodic 5-Second Stutter Fix (excluded):** do not add the standalone fix alongside **Engine Fix and Improvements: Stutter Begone** (`07 | #02`), which is the selected workaround and already provides network-state query caching through `CacheNetworkStateQueries`.
 
 ### 3. Lenny's Mod Loader (LML) load order
@@ -189,19 +180,18 @@ In `ModManager.exe`, arrange your LML packages in this exact **top-to-bottom** o
 3. `Catalogue Improvements` (`Catalogue Improvements`)
 4. `John Marston Restoration Project` (`JMRP V3.57`)
 5. `Nuevo Paraiso` (`!Mexico`)
-6. `Mexico Gameconfig Fixes` (`!Mexico Gameconfig`)
-7. `Trains Restored` (`Trains Restored`)
-8. `Horse Overhaul Mod` (`Horse Overhaul Mod 1.04.165`)
-9. `UWO Barns` (`UWO_Barns`)
-10. `UWO Wagon Paint` (`UWO_WagonPaint`)
-11. `Hunting Service` (`HuntingService`)
-12. `Companion System Relationship Fix` (`companion_system`)
-13. `Extended Player Animations` (`Animation Fixes/Extended_Player_Animations`)
-14. `A.E.M` (`A.E.M`)
-15. `Rededrunk's Ultimate Combat Overhaul` (`Rededrunk's Ultimate Combat Overhaul`)
-16. `Crime and Law Rebalance` (`crime_law`)
-17. `Improved Wanted System` (`Improved Wanted System`)
-18. `Graphical issue fixes` (`Fixes/Graphical issue fixes`)
+7. `Horse Overhaul Mod` (`Horse Overhaul Mod 1.04.165`)
+8. `UWO Barns` (`UWO_Barns`)
+9. `UWO Wagon Paint` (`UWO_WagonPaint`)
+10. `Hunting Service` (`HuntingService`)
+11. `Companion System Relationship Fix` (`companion_system`)
+12. `Extended Player Animations` (`Animation Fixes/Extended_Player_Animations`)
+13. `A.E.M` (`A.E.M`)
+14. `Rededrunk's Ultimate Combat Overhaul` (`Rededrunk's Ultimate Combat Overhaul`)
+15. `Crime and Law Rebalance` (`crime_law`)
+16. `Improved Wanted System` (`Improved Wanted System`)
+17. `Graphical issue fixes` (`Fixes/Graphical issue fixes`)
+18. `Mexico Gameconfig Fixes` (`!Mexico Gameconfig`)
 
 > [!NOTE]
 > For multi-part mods containing an `lml` folder, such as `lml\companion_system` and `lml\crime_law`, extract the intact named mod folder with its `install.xml` directly into `lml`. Do not scatter its contents into `lml\stream`.
