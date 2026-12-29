@@ -171,9 +171,9 @@ Apply these configuration changes, file cleanups and load-order adjustments afte
 
 ### 1. Keybind and INI adjustments (RDR2 root directory)
 
-- **`KillYourself.ini` (Kill Yourself 2.1, `01 | #06`):** set `MANUAL_MODE=Delete` (default: `K`) and `MULTI_MODE=Insert` (default: `T`). This avoids collisions with **Western Invest + Stew Pot**'s quick-withdrawal key (`K`), **Take NPCs Hostage**'s double-tap `T`, and enRAGE's contextual telegraph-clerk interaction (`T`).
+- **`KillYourself.ini` (Kill Yourself 2.1, `01 | #06`):** set `MANUAL_MODE=I` (default: `K`), `MULTI_MODE=-` (default: `T`), and `MAKE_NPCS_KILL_THEMSELVES_ENABLED=0`. Use single ASCII characters (`A`–`Z` / `0`–`9`) only, as the mod's INI parser reads only the first character—multi-letter names like `Delete` or `Insert` get parsed as `D` and `I`, causing movement keys to trigger the pose. This keeps only the cancelable manual mode on an unbound key (`I`) and avoids collisions with **Western Invest + Stew Pot**'s quick-withdrawal key (`K`), **Take NPCs Hostage**'s double-tap `T`, and enRAGE's contextual telegraph-clerk interaction (`T`).
 - **`Masked.ini` (Masked: Bounty and Honor, `02 | #04`):** under `[HonorDisplay]`, set `Enabled=0`. This hides the numeric honor value popup when pressing `Left Alt` or `D-Pad Down`, while leaving the masked bounty and honor mechanics active.
-- **`BankRobberyLawBridge.ini` (Banks of the West, `03 | #01`):** set `DisableBanking = 1`. This disables the duplicate teller deposit/withdrawal menus so **Western Invest + Stew Pot** (`03 | #10`) remains the collection's unified banking system. Bank robberies and law mechanics remain enabled.
+- **`BankRobberyLawBridge.ini` (Banks of the West, `03 | #01`):** set `DisableBanking = 1` *(recommended for a single unified bank interface)*. This disables the duplicate teller deposit/withdrawal menus so **Western Invest + Stew Pot** (`03 | #10`) acts as your primary bank, while keeping bank robberies and law mechanics enabled. *(Optional: leave `DisableBanking = 0` if you want both banking systems to coexist—Banks of the West operates at physical bank tellers with shared Arthur-to-John savings and death/bounty confiscation risk, while Western Invest handles post-office business ledgers separately.)*
 
 ### 2. Required file deletions and exclusions
 
