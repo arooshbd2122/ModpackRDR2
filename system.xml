@@ -37,8 +37,8 @@
   <advancedGraphics>
     <API>kSettingAPI_Vulkan</API>
     <locked value="false" />
-    <asyncComputeEnabled value="true" />
-    <transferQueuesEnabled value="true" />
+    <asyncComputeEnabled value="false" />
+    <transferQueuesEnabled value="false" />
     <shadowSoftShadows>kSettingLevel_Low</shadowSoftShadows>
     <motionBlur value="false" />
     <motionBlurLimit value="8.000000" />
@@ -48,7 +48,7 @@
     <waterReflectionQuality>kSettingLevel_Low</waterReflectionQuality>
     <waterSimulationQuality value="0" />
     <waterLightingQuality>kSettingLevel_Low</waterLightingQuality>
-    <furDisplayQuality>kSettingLevel_Medium</furDisplayQuality>
+    <furDisplayQuality>kSettingLevel_Low</furDisplayQuality>
     <maxTexUpgradesPerFrame value="5" />
     <shadowGrassShadows>kSettingLevel_Low</shadowGrassShadows>
     <shadowParticleShadows value="false" />
