@@ -142,7 +142,7 @@ The remaining bundles are arranged in a practical order. Skip any category you d
 | # | Mod | Download |
 |---:|---|---|
 | 01 | Graphical Issues Fixes <sup><a href="#note-11">[11]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/3728) |
-| 02 | Engine Fix and Improvements: Stutter Begone <sup><a href="#note-11">[11]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12140) |
+| 02 | Engine Fix and Improvements: Stutter Begone <sup><a href="#note-11">[11]</a></sup><sup><a href="#note-25">[25]</a></sup> | [Open mod page](https://nexusmods.com) |
 | 03 | Graphics.ytd Crash Fix <sup><a href="#note-11">[11]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/5250) |
 | 04 | Keyboard Input Lag Fix <sup><a href="#note-11">[11]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/4490) |
 
@@ -342,6 +342,13 @@ These notes separate confirmed requirements and documented incompatibilities fro
 > The original Nexus listing was removed after a rights-holder notice. The current archive link is not an official creator-hosted download.
 
 **[24] Nuevo Paraíso: The Forgotten Frontier archive status.** The original Nexus listing was removed after a rights-holder notice, and the link in this repository points to an archive copy rather than an active creator-hosted page. Verify the source and current permissions before downloading or sharing it; this collection does not host the files or grant redistribution rights.
+
+<a id="note-25"></a>
+
+> [!TIP]
+> **Integrated GPU (Intel Iris Xe) users:** adjust the Vulkan staging and texture pool settings in `EngineFixAndImprovements.ini` to prevent mid-session `ERR_GFX_STATE` crashes.
+
+**[25] Engine Fix and Improvements: Vulkan & iGPU tuning.** Default `EngineFixAndImprovements.ini` enables `ExpandStagingBlocks = true` (`StagingBlockMB = 64`) and relies on dedicated-VRAM auto-calibration (`CustomVramPoolMB = 0`). On integrated GPUs such as Intel Iris Xe (which report 128 MB of dedicated device-local VRAM while sharing system RAM), 64 MB Vulkan staging allocations can overflow the device-local heap under heavy LML texture loads (`WhyEm's DLC`, `Nuevo Paraíso`, `Horse Overhaul Mod`) and trigger a Windows display-driver reset (`ERR_GFX_STATE`). If you play on an iGPU with 16–32 GB of system RAM, set `ExpandStagingBlocks = false`, `StagingBlockMB = 32`, `CustomVramPoolMB = 3072` (or `2048` on 16 GB RAM), and `PrefetchShaderCache = false` in `EngineFixAndImprovements.ini`, alongside `<asyncComputeEnabled value="false" />` and `<transferQueuesEnabled value="false" />` in `system.xml`. Discrete GPU users with 8 GB+ dedicated VRAM can leave the defaults untouched.
 
 ## Replaced and Removed Entries
 
