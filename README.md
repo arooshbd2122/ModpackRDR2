@@ -167,29 +167,55 @@ These tools help install, organise, and remove mods. They are not gameplay mods 
 
 ## Post-install work
 
-Do these steps after copying the files. Back up your INIs, saves and mod-owned data before changing anything.
+Apply these configuration changes, file cleanups and load-order adjustments after extracting the collection. They help prevent keybind collisions, duplicate systems and LML file overwrites. Back up your INI files, saves and mod-owned data before making changes.
 
-### Configuration
+### 1. Keybind and INI adjustments (RDR2 root directory)
 
-- **Banks of the West:** open `BankRobberyLawBridge.ini` and set `DisableBanking = 1`. This turns off its teller deposit/withdrawal system while keeping bank robberies and law mechanics active. **Western Invest + Stew Pot** is the collection's single banking interface.
-- **Masked (Bounty and Honor):** in `Masked.ini`, set `Enabled=0` under `[HonorDisplay]`. This hides the numeric honor readout only. Leave the bounty and honor systems enabled so masked bounty protection and honor protection continue working.
-- **Kill Yourself 2.1:** in `KillYourself.ini`, set `MANUAL_MODE=Delete` and `MULTI_MODE=Insert` instead of the defaults `K` and `T`. This moves its manual and multi-mode shortcuts away from Western Invest + Stew Pot's `K` withdrawal shortcut and Take NPCs Hostage's double-tap `T`; enRAGE also uses `T` contextually at telegraph clerks.
-- **Rededrunk's Ultimate Combat Overhaul:** install the separate **AI Base** optional file instead of the normal main package. **Do not install both.** AI Base focuses on enemy AI behaviour and avoids the main package's player-side combat changes.
+- **`KillYourself.ini` (Kill Yourself 2.1, `01 | #06`):** set `MANUAL_MODE=Delete` (default: `K`) and `MULTI_MODE=Insert` (default: `T`). This avoids collisions with **Western Invest + Stew Pot**'s quick-withdrawal key (`K`), **Take NPCs Hostage**'s double-tap `T`, and enRAGE's contextual telegraph-clerk interaction (`T`).
+- **`Masked.ini` (Masked: Bounty and Honor, `02 | #04`):** under `[HonorDisplay]`, set `Enabled=0`. This hides the numeric honor value popup when pressing `Left Alt` or `D-Pad Down`, while leaving the masked bounty and honor mechanics active.
+- **`BankRobberyLawBridge.ini` (Banks of the West, `03 | #01`):** set `DisableBanking = 1`. This disables the duplicate teller deposit/withdrawal menus so **Western Invest + Stew Pot** (`03 | #10`) remains the collection's unified banking system. Bank robberies and law mechanics remain enabled.
 
-### File placement and load order
+### 2. Required file deletions and exclusions
 
-- **The Forgotten Frontier + Trains Restored:** remove `=MexicoTrains=.asi` from the RDR2 root folder and `lml\RidingTheRails` from the LML folder so Trains Restored controls the train files. Back up your save first because some railway progression can persist.
-- **LML folder structure:** keep multi-part mods inside their named LML folders, with their `install.xml` files intact. For example, keep `lml\companion_system` and `lml\crime_law` as complete subfolders; do not scatter their contents into `lml\stream`.
-- **LML priority:** place **Crime and Law Rebalance and Enhancement** (`crime_law`) below **Rededrunk's Ultimate Combat Overhaul - AI Base** in LML Mod Manager. In this tested setup, that lets its `crimeinformation.meta` and `combatbehaviour.meta` take priority.
-- **Stutter fix:** keep **Engine Fix and Improvements: Stutter Begone** as the selected workaround. The standalone **Periodic 5-Second Stutter Fix** is not included; do not add it alongside Engine Fix's `CacheNetworkStateQueries` workaround.
+- **The Forgotten Frontier (`05 | #03`) + Trains Restored (`04 | #08`) compatibility:** delete `=MexicoTrains=.asi` from the RDR2 root directory and delete `lml\RidingTheRails` from your `lml` folder. This prevents the Mexico train files from conflicting with **Trains Restored**. Back up your save first, as some railway progression may persist in the save.
+- **Periodic 5-Second Stutter Fix (excluded):** do not add the standalone fix alongside **Engine Fix and Improvements: Stutter Begone** (`07 | #02`), which is the selected workaround and already provides network-state query caching through `CacheNetworkStateQueries`.
 
-### Gameplay and save notes
+### 3. Lenny's Mod Loader (LML) load order
 
-- **Chapter 1 / Colter:** some free-roam scripts are gated during the prologue. Companion System's recruit prompt unlocks at Horseshoe Overlook in Chapter 2, and Improved Wanted System's free-roam wanted/bounty hooks may also be unavailable in Chapter 1. This is a progression gate, not necessarily a broken install.
-- **UHCO + Ultimate Wagon:** the two mods use separate data systems and can coexist. Before donating a hunted carcass to Cripps, unload it from an Ultimate Wagon onto your horse or into your hands. Do not start a UHCO delivery mission while using a claimed Ultimate Wagon.
-- **Back up mod data:** keep copies of `UHO.dat`, Ultimate Wagon data and Banks of the West data files before updates or removal. Banks of the West can create `.cooldowns.dat` and `.txlog.dat`. If UHCO does not generate `UHO.dat`, follow the author's troubleshooting instructions, which may require running both `RDR2.exe` and `PlayRDR2.exe` as administrator.
+In `ModManager.exe`, arrange your LML packages in this exact **top-to-bottom** order, then click **Save**. Lower entries overwrite higher entries when they contain files with the same path. Setting the priority correctly can help reduce crashes caused by conflicting or overwritten files, although it cannot guarantee that every launch will succeed.
 
-The optional `system.xml` preset is not part of this release yet. If it is added later, treat it as a starting point rather than a universal performance fix. Back up your existing file and review resolution, refresh rate, HDR and graphics API settings before using it.
+1. `Red Dead Offline` (`red_dead_offline`)
+2. `WhyEm's DLC: Red Dead Offline Edition` (`WhyEm_DLC`)
+3. `Catalogue Improvements` (`Catalogue Improvements`)
+4. `John Marston Restoration Project` (`JMRP V3.57`)
+5. `Nuevo Paraiso` (`!Mexico`)
+6. `Mexico Gameconfig Fixes` (`!Mexico Gameconfig`)
+7. `Trains Restored` (`Trains Restored`)
+8. `Horse Overhaul Mod` (`Horse Overhaul Mod 1.04.165`)
+9. `UWO Barns` (`UWO_Barns`)
+10. `UWO Wagon Paint` (`UWO_WagonPaint`)
+11. `Hunting Service` (`HuntingService`)
+12. `Companion System Relationship Fix` (`companion_system`)
+13. `Extended Player Animations` (`Animation Fixes/Extended_Player_Animations`)
+14. `A.E.M` (`A.E.M`)
+15. `Rededrunk's Ultimate Combat Overhaul` (`Rededrunk's Ultimate Combat Overhaul`)
+16. `Crime and Law Rebalance` (`crime_law`)
+17. `Improved Wanted System` (`Improved Wanted System`)
+18. `Graphical issue fixes` (`Fixes/Graphical issue fixes`)
+
+> [!NOTE]
+> For multi-part mods containing an `lml` folder, such as `lml\companion_system` and `lml\crime_law`, extract the intact named mod folder with its `install.xml` directly into `lml`. Do not scatter its contents into `lml\stream`.
+
+> [!IMPORTANT]
+> Keep **Crime and Law Rebalance and Enhancement** (`crime_law`) below **Rededrunk's Ultimate Combat Overhaul, AI Base**. In this tested setup, this allows `crimeinformation.meta` and `combatbehaviour.meta` from Crime and Law Rebalance to take priority.
+
+### 4. Gameplay and progression notes
+
+- **Chapter 1 (Colter) lockouts:** scripted prologue saves suppress some free-roam systems. The **Companion System** gang-member recruit prompt unlocks once you reach **Horseshoe Overlook (Chapter 2)**. This is a progression gate, not necessarily a broken installation.
+- **UHCO vs. Ultimate Wagon:** both mods are by AlejahH and use separate data systems (`UHO.*` and `UWO.*`), so they can coexist. Unload hunted carcasses from an **Ultimate Wagon** onto your horse or into your hands before turning them in at Cripps' camp. Never start a **UHCO** delivery mission using a claimed **Ultimate Wagon**.
+- **Back up mod data:** keep copies of `UHO.dat`, Ultimate Wagon data and Banks of the West data files before updating or removing their respective mods. Banks of the West can create `.cooldowns.dat` and `.txlog.dat`. If UHCO does not generate `UHO.dat`, follow the author's troubleshooting instructions, which may require running both `RDR2.exe` and `PlayRDR2.exe` as administrator.
+
+The optional `system.xml` preset is not part of this release. If it is added later, treat it as a starting point rather than a universal performance fix. Back up your existing file and review resolution, refresh rate, HDR and graphics API settings before using it.
 
 ## Notes
 
