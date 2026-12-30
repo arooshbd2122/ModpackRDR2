@@ -317,7 +317,7 @@ These notes separate confirmed requirements and documented incompatibilities fro
 > [!WARNING]
 > The original Nexus listing was removed after a rights-holder notice. The current archive link is not an official creator-hosted download.
 
-**[24] Nuevo Paraíso: The Forgotten Frontier archive status.** The original Nexus listing was removed after a rights-holder notice, and the link in this repository points to an archive copy rather than an active creator-hosted page. Verify the source and current permissions before downloading or sharing it; this collection does not host the files or grant redistribution rights.
+**[24] Nuevo Paraíso: The Forgotten Frontier archive status.** The original Nexus listing was removed after a rights-holder notice, and the link in this repository points to an archive copy rather than an active creator-hosted page. Verify the source and current permissions before downloading or sharing it; this collection does not host the files or grant redistribution rights. Its bundled `=MexicoTrains=.asi` and `lml\RidingTheRails` files are kept intact in this release — the earlier instruction to delete them only applied when Trains Restored was also installed, and Trains Restored has since been removed from this pack, so the conflict no longer applies.
 
 <a id="note-25"></a>
 
