@@ -120,6 +120,9 @@ The remaining bundles are arranged in a practical order. Skip any category you d
 
 ## 05 | World, Maps & Immersion
 
+> [!WARNING]
+> **Red Dead Presence:** This mod is known for causing problems with loading a save file or creating a new game. If you encounter the same problem, disable or remove the mod.
+
 | # | Mod | Download |
 |---:|---|---|
 | 01 | Custom Gang Mod | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1240) |
@@ -293,6 +296,9 @@ These notes separate confirmed requirements and documented incompatibilities fro
 **[17] Online-content unlocker: use one.** Sir Joseph's Enhanced Online Content Unlocker is the selected unlocker; remove other unlocker packages such as LML OCU, LITE/Better LITE or an unlocker `version.dll` before installing it. Do not confuse an unlocker `version.dll` with a separate ASI-loader `version.dll`, and do not install Gun Tricks' optional unlocker files on top of Sir Joseph's OCU.
 
 <a id="note-18"></a>
+
+> [!WARNING]
+> **Red Dead Presence save/load warning:** The mod is known for causing problems with loading a save file or creating a new game. If you encounter the same problem, disable or remove the mod.
 
 **[18] Ambient events and living-world scripts.** enRAGE is marked Early Access, while Random Events Mod adds encounters and requires Script Hook V2; test their event frequency, NPC/animal spawns and mission suppression together. Red Dead Presence only displays activity through Discord Rich Presence and does not add world events.
 

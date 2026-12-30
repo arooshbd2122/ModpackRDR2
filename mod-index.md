@@ -87,11 +87,14 @@ This is the ordered inventory for the collection. It is an index, not a substitu
 
 ## 05 | World, Maps & Immersion
 
+> [!WARNING]
+> **Red Dead Presence:** This mod is known for causing problems with loading a save file or creating a new game. If you encounter the same problem, disable or remove the mod.
+
 | # | Entry | Purpose / important note | Source |
 |---:|---|---|---|
 | 01 | **Custom Gang Mod** | Adds gang creation/customisation and gang NPC features; test alongside follower systems. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/1240) |
 | 02 | **Nuevo Paraíso: The Forgotten Frontier** | Archived project link, not an active creator-hosted page; original Nexus listing was removed after a rights-holder notice. Verify source/permissions before downloading. | [Archived project files](https://archive.org/details/nuevo-paraiso-the-forgotten-frontier) |
-| 03 | **Red Dead Presence** | Discord Rich Presence integration; passive and not an ambient-event mod. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/3268) |
+| 03 | **Red Dead Presence** | Discord Rich Presence integration; passive and not an ambient-event mod. Known issue: may prevent saves from loading or a new game from being created; disable or remove it if affected. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/3268) |
 | 04 | **Random Events Mod (REM)** | Adds dynamic world events; F12 menu default; V2 requirement. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/9379) |
 
 ## 06 | Performance, Fixes & Utilities
