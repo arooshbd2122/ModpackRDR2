@@ -2,7 +2,7 @@
 
 **THE WESTERN SANDBOX**
 
-**Document status:** Final catalogue | **Last reviewed:** 29 December 2026
+**Document status:** Final catalogue | **Last reviewed:** 30 December 2026
 
 This is the ordered inventory for the collection. It is an index, not a substitute for each author’s installation instructions. The README contains the detailed compatibility notes, runtime matrix, known overlaps, save-data cautions and installation guidance.
 
@@ -14,20 +14,20 @@ This is the ordered inventory for the collection. It is an index, not a substitu
 - **59 main + optional entries** in the gameplay/loadout documentation (56 main + 3 optional).
 
 > [!IMPORTANT]
-> The list contains both gameplay mods and supporting infrastructure. Script Hook RDR2 is the base runtime; ScriptHookRDR2DotNet V2 is an additional .NET extension. They are not interchangeable. See [README note 1](README.md#note-1) and [note 15](README.md#note-15).
+> The list contains both gameplay mods and supporting infrastructure. ScriptHookRDR2 V2 is the base runtime; the compatibility-fixed ScriptHookRDR2DotNet-V2 is an additional .NET extension. They are not interchangeable. See [README note 1](README.md#note-1) and [note 14](README.md#note-14).
 
 ## 00 | Core & Foundation
 
 | # | Entry | Purpose / important note | Source |
 |---:|---|---|---|
-| 01 | **Script Hook RDR2** | Alexander Blade base runtime for native-function ASI plugins; Story Mode only. | [Author / download page](https://www.dev-c.com/rdr2/scripthookrdr2/) |
-| 02 | **Rampage Trainer** | Trainer and in-game utility menu; smoke-tested with the original AB runtime in this setup. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/233) |
+| 01 | **ScriptHookRDR2 V2** | Base runtime for ASI plugins in this pack; alternative to Alexander Blade's ScriptHookRDR2 with a mod manager UI; Story Mode only. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/1472) |
+| 02 | **Rampage Trainer** | Trainer and in-game utility menu; earlier user testing was on the original AB runtime, so re-verify on ScriptHookRDR2 V2. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/233) |
 | 03 | **Sir Joseph's Enhanced Online Content Unlocker** | Selected online-content unlocker; use one unlocker only. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/11649) |
 | 04 | **Red Dead Offline** | Unlocks online-origin catalogue content for Story Mode; install before WhyEm RDO Edition. | [Author / download page](https://www.rdr2mods.com/downloads/rdr2/weapons/103-red-dead-offline/) |
 | 05 | **WhyEm's DLC: Red Dead Offline Edition** | Content expansion variant built for Red Dead Offline; do not combine with other WhyEm variants. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/671) |
 | 06 | **Lenny's Mod Loader (LML)** | Loader for LML data and replacement files. | [Author / download page](https://www.rdr2mods.com/downloads/rdr2/tools/76-lennys-mod-loader-rdr/) |
 | 07 | **Sir Joseph's LML Startup Crash Fix** | Startup compatibility fix for LML-heavy setups. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/8928) |
-| 08 | **ScriptHookRDR2DotNet V2** | Additional .NET scripting extension; requires Alexander Blade C++ Script Hook and .NET Framework 4.8+. | [Author / download page](https://github.com/Halen84/ScriptHookRDR2DotNet-V2/releases) |
+| 08 | **ScriptHookRDR2DotNet-V2 (compatibility fix)** | Patched build of ScriptHookRDR2DotNet-V2 that fixes a boolean-return bug with ScriptHookRDR2 V2; requires ScriptHookRDR2 V2 as the base runtime. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/8977) |
 
 ## 01 | Player, Character & Animations
 
@@ -139,7 +139,7 @@ These are desktop/file-management tools, not in-game mods. They are listed for c
 
 ### Important integration points
 
-- **Base runtime vs .NET extension:** choose the base Script Hook required by each mod. ScriptHookRDR2DotNet V2 is an additional .NET scripting extension and requires Alexander Blade’s C++ Script Hook.
+- **Base runtime vs .NET extension:** ScriptHookRDR2 V2 is the base runtime for this pack. ScriptHookRDR2DotNet-V2 (8977 build) is an additional .NET scripting extension and requires it. Do not keep the original Alexander Blade hook in the same game folder.
 - **Online-content unlocker:** use only one unlocker. The selected option is Sir Joseph’s Enhanced Online Content Unlocker.
 - **Red Dead Offline + WhyEm:** install Red Dead Offline before the matching WhyEm RDO Edition; do not mix WhyEm variants.
 - **Mexico trains:** Trains Restored conflicts with the Forgotten Frontier Mexico train files; follow the README removal instructions if combining them.
