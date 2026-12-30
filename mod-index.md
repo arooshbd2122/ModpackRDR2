@@ -52,7 +52,7 @@ This is the ordered inventory for the collection. It is an index, not a substitu
 | 07 | **Take NPCs Hostage** | Hostage interaction; double-tap T overlaps with Kill Yourself, while enRAGE has a separate contextual T interaction. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/1506) |
 | 08 | **Seats** | Adds usable seating/interactions. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/474) |
 | 09 | **enRAGE: Living World and Nemesis System** | Living-world and nemesis/event framework; early-access caveat and runtime alternatives apply. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/10967) |
-| 10 | **Improved Wanted System** | Adds dynamic wanted-system behaviour/posters; V2 and LML are listed requirements. Known to throw errors for some users — if your game is crashing, try disabling/removing this mod first. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/11343) |
+| 10 | **Improved Wanted System** | Adds dynamic wanted-system behaviour/posters; V2 and LML are listed requirements. Known to throw errors for some users, so if your game is crashing, try disabling or removing this mod first. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/11343) |
 
 ## 03 | Crime, Money, Business & Activities
 
@@ -135,7 +135,7 @@ These are desktop/file-management tools, not in-game mods. They are listed for c
 - **Red Dead Offline + WhyEm:** install Red Dead Offline before the matching WhyEm RDO Edition; do not mix WhyEm variants.
 - **Periodic stutter fixes:** this collection uses Engine Fix’s built-in `CacheNetworkStateQueries` workaround. The standalone Periodic 5-Second Stutter Fix is excluded.
 - **Keybinds:** T is used by Kill Yourself and Take NPCs Hostage, with an additional contextual T interaction in enRAGE. Optional T.W.O. uses F6, which is also the vanilla Photo Mode key.
-- **Known error-prone mod:** Improved Wanted System has reported error/crash issues for some users; if your game is unstable, try disabling or removing it as a first troubleshooting step.
+- **Known error-prone mod:** Improved Wanted System has reported error and crash issues for some users. If your game is unstable, try disabling or removing it first before you dig into anything else.
 - **Shared systems are not automatically file conflicts:** banking, law, horses, companions, animals, jobs and cargo have documented overlaps to test, but only confirmed incompatibilities are labelled as such in the README.
 
 ## Count and scope convention
