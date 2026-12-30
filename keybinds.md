@@ -1,10 +1,10 @@
 # Aroosh's RDR2 ModPack - Keybind Reference
 
-**Scope:** all 56 main entries and all 3 optional overhauls in the current `mod-index.md` (59 entries total), including ScriptHookRDR2DotNet V2. Removed entries are not listed. The two mod-management utilities are listed separately at the end because they do not add in-game controls.
+**Scope:** all 56 main entries and all 3 optional overhauls in the current `mod-index.md` (59 entries total), including ScriptHookRDR2 V2 and the ScriptHookRDR2DotNet-V2 compatibility build. Removed entries are not listed. The two mod-management utilities are listed separately at the end because they do not add in-game controls.
 
-**Last reviewed:** 29 December 2026
+**Last reviewed:** 30 December 2026
 
-**Research standard:** this is a documentation audit, not an in-game keylogger. A key is called a *documented default* only when the mod page, readme, or author documentation states it. “No dedicated bind documented” does **not** mean the mod has no interactions; it means I could not verify a separate mod-specific shortcut in the reviewed documentation. Such mods may use ordinary game prompts, interaction menus, or passive file changes. Always check the INI/config shipped with the exact downloaded version before changing controls.
+**Research standard:** this is a documentation audit, not an in-game keylogger. A key is called a *documented default* only when the mod page, readme, or author documentation states it. "No dedicated bind documented" does **not** mean the mod has no interactions; it means I could not verify a separate mod-specific shortcut in the reviewed documentation. Such mods may use ordinary game prompts, interaction menus, or passive file changes. Always check the INI/config shipped with the exact downloaded version before changing controls.
 
 **Controller note:** button labels are given as Xbox / PlayStation where the source identifies both. Keyboard controls are the primary reference.
 
@@ -14,8 +14,8 @@
 
 | Mod | Keyboard controls / status | Controller / configuration |
 |---|---|---|
-| Script Hook RDR2 | No gameplay hotkey. Base runtime dependency only. | N/A |
-| ScriptHookRDR2DotNet V2 | No gameplay hotkey. Additional .NET scripting extension; it requires the Alexander Blade C++ Script Hook, .NET Framework 4.8+ and the Visual C++ 2019 x64 Redistributable. It does not replace the base hook. | N/A. [Project and requirements](https://github.com/Halen84/ScriptHookRDR2DotNet-V2) |
+| ScriptHookRDR2 V2 | **Shift + F12** opens and closes the V2 mod-manager interface, but only if its interface is enabled in `ScriptHookConfig.ini`. The 8977 compatibility page says to set interface and other specific features to `false`, so the default pack setup should not rely on this key. **Ctrl + R** unloads all V2 mods and reloads them (per the V2 troubleshooting article). **F3** is used in the Bandit Hideouts docs as a mod-specific disable toggle, not a V2 key. [Mod page](https://www.nexusmods.com/reddeadredemption2/mods/1472) · [Troubleshooting article](https://www.nexusmods.com/reddeadredemption2/articles/555) | N/A |
+| ScriptHookRDR2DotNet-V2 (compatibility fix, nexusmods 8977) | No gameplay hotkey. Additional .NET scripting extension; it requires ScriptHookRDR2 V2 as the base runtime, .NET Framework 4.8+ and the Visual C++ 2019 x64 Redistributable. Patched build; replaces the older DotNet V2 files. [Mod page](https://www.nexusmods.com/reddeadredemption2/mods/8977) · [Upstream project](https://github.com/Halen84/ScriptHookRDR2DotNet-V2) | N/A |
 | Rampage Trainer | **F5** opens the trainer. Navigate with arrow keys or Numpad 8/2/4/6; Backspace or Numpad 0 goes back; Enter selects. | Xbox **RB + A** / PlayStation **R1 + X** opens it; D-pad navigates, B/Circle backs out, A/X selects. Opening key can be changed in `Settings.json` or the in-game settings. [Official Nexus docs](https://www.nexusmods.com/reddeadredemption2/mods/233?tab=docs) |
 | Sir Joseph's Enhanced Online Content Unlocker | No gameplay hotkey. Features are toggled in `SirJosephsOnlineContentUnlocker.ini`; changes require a restart. | N/A. [Mod page](https://www.nexusmods.com/reddeadredemption2/mods/11649) |
 | Red Dead Offline | No dedicated keybind documented; adds catalogue/content data. | N/A |
@@ -43,7 +43,7 @@
 | Crime and Law Rebalance and Enhancement | No dedicated mod-specific hotkey documented; law changes are passive. | N/A |
 | Masked (Bounty and Honor) | The optional honor-value readout can be triggered with **Left Alt**; this pack disables it through `[HonorDisplay] Enabled=0` in `Masked.ini`. | The readout can also be triggered with **D-pad Down**; its display is disabled in this pack while masked bounty/honor protection remains enabled. |
 | Kill Children | No dedicated keybind documented in the reviewed mod listing. | Not documented. |
-| Drag NPCs | The scripted version includes `DragPeds_Scripted_Config.ini`, which allows the keyboard bindings for dragging/shoving to be changed. The current public page confirms configurability and controller support but does **not** clearly state the default keyboard key; do not assume it is the key from a similarly named “Drag NPCs Forcibly” mod. [Author's mod page and configuration discussion](https://www.rdr2mods.com/downloads/rdr2/scripts/278-drag-npcs/) | Controller support is included; exact default button not confirmed in the current page. |
+| Drag NPCs | The scripted version includes `DragPeds_Scripted_Config.ini`, which allows the keyboard bindings for dragging/shoving to be changed. The current public page confirms configurability and controller support but does **not** clearly state the default keyboard key; do not assume it is the key from a similarly named "Drag NPCs Forcibly" mod. [Author's mod page and configuration discussion](https://www.rdr2mods.com/downloads/rdr2/scripts/278-drag-npcs/) | Controller support is included; exact default button not confirmed in the current page. |
 | Take NPCs Hostage | **Double-tap T** near an NPC while a pistol/revolver is equipped. | **Double-tap Right Stick**. [Current v2.0 instructions](https://www.nexusmods.com/reddeadredemption2/mods/1506?BH=1) |
 | Seats | Approach a usable seat and **hold the on-screen prompt key** to sit. Hold the same prompt again to stand, or use a movement key. This is a contextual game prompt, not a separate fixed global hotkey. | Follow the on-screen interaction prompt. [Mod page](https://www.nexusmods.com/reddeadredemption2/mods/474) |
 | enRAGE: Living World and Nemesis System | **F11** opens the menu; **TAB** changes menu views (hold to search); **I** interrogates a targeted NPC; **T** at a telegraph clerk opens telegram interaction; **O** in the menu opens Settings; **C** in the menu cycles name cards; **Alt + F11** opens all settings; **F11**, then **G**, reopens the welcome guide. Menu key is configurable, including key combinations. [Current author controls](https://www.nexusmods.com/reddeadredemption2/mods/10967) | Double-tap **D-pad Right** opens the menu; D-pad Up interrogates; Start opens Settings; View changes views; other menu mappings are shown in the author's current control list. |
@@ -125,6 +125,8 @@ These are the conflicts worth addressing before enabling the whole pack. A share
 | **F6** | T.W.O.; vanilla Photo Mode | T.W.O. uses F6 to toggle the wildlife overhaul, which is also the vanilla Photo Mode key on the documented keyboard layout. If this causes accidental toggles, change T.W.O.'s key in `TrueWildlifeOverhaul.cs`. |
 | **F11** | enRAGE | enRAGE uses F11 by default. Its menu key is configurable (including combinations such as Shift+F9 or Ctrl+End); check for any other installed script using F11. |
 | **F12** | Random Events Mod | REM uses F12 by default. No second F12 binding is documented among this pack's confirmed controls. |
+| **Shift + F12** | ScriptHookRDR2 V2 (interface, if enabled) | V2's mod-manager interface opens with Shift + F12 only when its interface is enabled. The 8977 compatibility page says to disable interface features, so this key should be inactive in the recommended setup. If you enable the interface, check that it does not collide with anything else. |
+| **Ctrl + R** | ScriptHookRDR2 V2 | Unloads all V2 mods and reloads them. Useful for debugging. Make sure nothing else you use relies on Ctrl + R. |
 | **F9** | Unbridled; T.W.O. | Unbridled opens its menu with F9. T.W.O. explicitly leaves F9 unused to avoid a known conflict with Ped Damage Overhaul; no direct conflict between these two is documented. |
 | **G** | Useful Radar; Duels | Useful Radar uses G for its options while Radar Mode is active. The older Duels mod is reported to use G to challenge an NPC. This is context-dependent; if both actions misfire, rebind one. |
 | **E** | Western Invest | Western Invest uses E for its supported post-office interface. This is a contextual interaction, not a global shortcut. |
@@ -149,8 +151,10 @@ These are the conflicts worth addressing before enabling the whole pack. A share
 
 ## Research notes and source links
 
-The key mappings above were checked against current author documentation where available. ScriptHookRDR2DotNet V2 is an additional .NET scripting extension, not a base-hook replacement, and has no gameplay hotkey. Masked's optional honor readout is disabled in this pack, so its Left Alt / D-pad Down display trigger is listed for reference only. The most detailed control references are:
+The key mappings above were checked against current author documentation where available. ScriptHookRDR2DotNet-V2 (8977 build) is an additional .NET scripting extension, not a base-hook replacement, and has no gameplay hotkey. Masked's optional honor readout is disabled in this pack, so its Left Alt / D-pad Down display trigger is listed for reference only. The most detailed control references are:
 
+- [ScriptHookRDR2 V2 - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/1472)
+- [ScriptHookRDR2DotNet-V2 compatibility fix - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/8977)
 - [Rampage Trainer - Nexus documentation](https://www.nexusmods.com/reddeadredemption2/mods/233?tab=docs)
 - [Gun Tricks - Nexus documentation](https://www.nexusmods.com/reddeadredemption2/mods/818?tab=docs)
 - [Kill Yourself 2.1 - RDR2Mods](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/)
@@ -169,6 +173,5 @@ The key mappings above were checked against current author documentation where a
 - [Useful Radar - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/12304)
 - [Masked (Bounty and Honor) - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/8287)
 - [T.W.O. - Nexus](https://www.nexusmods.com/reddeadredemption2/mods/8215)
-- [ScriptHookRDR2DotNet V2 - GitHub](https://github.com/Halen84/ScriptHookRDR2DotNet-V2)
 
-For entries marked “no dedicated keybind documented”, I reviewed the linked mod listing and available public description/documentation but did not find a reliable separate hotkey to record. That status should be upgraded if the installed archive's README/INI reveals a key not stated on the public page.
+For entries marked "no dedicated keybind documented", I reviewed the linked mod listing and available public description/documentation but did not find a reliable separate hotkey to record. That status should be upgraded if the installed archive's README/INI reveals a key not stated on the public page.
