@@ -1,7 +1,7 @@
 # Aroosh's RDR2 ModPack - Legal, Credits & Permissions
 
 **THE WESTERN SANDBOX**  
-**Document status:** Release documentation | **Last reviewed:** 29 December 2026
+**Document status:** Release documentation | **Last reviewed:** 30 December 2026
 
 ## 1. Unofficial fan-made collection
 
@@ -21,14 +21,15 @@ The following credits cover the 56 main entries, 3 optional overhauls and 2 desk
 
 | Project | Creator(s) / credits |
 |---|---|
-| [Script Hook RDR2](https://www.dev-c.com/rdr2/scripthookrdr2/) | Alexander Blade |
+| [ScriptHookRDR2 V2](https://www.nexusmods.com/reddeadredemption2/mods/1472) | kepmehz; V2 is an alternative to Alexander Blade's ScriptHookRDR2 and keeps its API architecture, so Alexander Blade is credited for the original API |
+| [Script Hook RDR2 (original, Alexander Blade)](https://www.dev-c.com/rdr2/scripthookrdr2/) | Alexander Blade; the original is no longer the base runtime for this pack and is listed for reference |
 | [Rampage Trainer](https://www.nexusmods.com/reddeadredemption2/mods/233) | RampageDev |
 | [Sir Joseph's Enhanced Online Content Unlocker](https://www.nexusmods.com/reddeadredemption2/mods/11649) | SirJosephWindsor |
 | [Red Dead Offline](https://www.rdr2mods.com/downloads/rdr2/weapons/103-red-dead-offline/) | LMS, Senexis and bolmin |
 | [WhyEm's DLC: Red Dead Offline Edition](https://www.nexusmods.com/reddeadredemption2/mods/671) | WhyEm |
 | [Lenny's Mod Loader](https://www.rdr2mods.com/downloads/rdr2/tools/76-lennys-mod-loader-rdr/) | LMS |
 | [Sir Joseph's LML Startup Crash Fix](https://www.nexusmods.com/reddeadredemption2/mods/8928) | SirJosephWindsor |
-| [ScriptHookRDR2DotNet V2](https://github.com/Halen84/ScriptHookRDR2DotNet-V2) | Halen84; upstream/original implementation credit to Saltyq; ScriptHookVDotNet contributor credits include crosire and kagikn |
+| [ScriptHookRDR2DotNet-V2 compatibility fix](https://www.nexusmods.com/reddeadredemption2/mods/8977) | onenowy (patched build); base project by Halen84 ([ScriptHookRDR2DotNet-V2](https://github.com/Halen84/ScriptHookRDR2DotNet-V2)); original ScriptHookRDR2DotNet by Saltyq; shout-outs to slipzdev, Crosire and the original SHVDN team |
 
 #### 01 - Player, character and animations
 
@@ -142,6 +143,8 @@ The original Nexus listing was removed following a rights-holder notice. The arc
 
 Do **not** re-upload, mirror, bundle, sell, monetize, modify-and-redistribute, or otherwise redistribute third-party archives, scripts, models, textures, audio, code or other assets unless the relevant rights holder has expressly allowed it under a license or written permission. Download each mod directly from its creator's page and follow that page's current permissions. A link in this repository is not redistribution permission.
 
+The original Alexander Blade ScriptHookRDR2 permits modification and bug-fix releases with credit to its author, but does not permit converting it to work on other games. ScriptHookRDR2 V2 and the ScriptHookRDR2DotNet-V2 compatibility build are third-party derivatives of that work, so their pages should be followed for their own terms and the original author should stay credited wherever they are referenced.
+
 The documentation may describe the selected loadout, dependencies, compatibility notes and public download links. That does not grant rights to third-party material. Any separately authored configuration preset, including a future `system.xml`, is a configuration aid only and does not grant rights to game or mod assets.
 
 ## 4. Compatibility, saves and user responsibility
@@ -156,7 +159,7 @@ Before installing, updating, changing runtimes or uninstalling mods:
 - Add mods in small batches and test in Story Mode.
 - Do not assume removing a plugin also removes or safely migrates its saved data.
 
-The collection is intended for **Story Mode**. Script Hook RDR2 is not intended for Red Dead Online. Respect the base runtime's online restrictions and do not use this collection to gain an unfair advantage in multiplayer.
+The collection is intended for **Story Mode**. The script hooks used by this collection are not intended for Red Dead Online. Respect the base runtime's online restrictions and do not use this collection to gain an unfair advantage in multiplayer.
 
 ## 5. Third-party music and external players
 
