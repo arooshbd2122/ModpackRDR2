@@ -163,7 +163,7 @@ Apply these configuration changes, file cleanups and load-order adjustments afte
 
 - **`KillYourself.ini` (Kill Yourself 2.1, `01 | #05`):** set `MANUAL_MODE=.` (maps to `Delete`, default: `K`), `MULTI_MODE=-` (maps to `Insert`, default: `T`), and `MAKE_NPCS_KILL_THEMSELVES_ENABLED=0`. Use single ASCII characters only, as the mod's INI parser reads only the first character and passes its ASCII code directly to Windows virtual-key checks (`.` = ASCII `46` / `VK_DELETE`; `-` = ASCII `45` / `VK_INSERT`; writing `Delete` or `Insert` gets parsed as `D` and `I`). This keeps cancelable manual mode on `Delete` while avoiding collisions with **Western Invest + Stew Pot**'s quick-withdrawal key (`K`), **Take NPCs Hostage**'s double-tap `T`, and enRAGE's contextual telegraph-clerk interaction (`T`).
 - **`Masked.ini` (Masked: Bounty and Honor, `02 | #04`):** under `[HonorDisplay]`, set `Enabled=0`. This hides the numeric honor value popup when pressing `Left Alt` or `D-Pad Down`, while leaving the masked bounty and honor mechanics active.
-- **`BankRobberyLawBridge.ini` (Banks of the West, `03 | #01`):** set `DisableBanking = 1` *(recommended for a single unified bank interface)*. This disables the duplicate teller deposit/withdrawal menus so **Western Invest + Stew Pot** (`03 | #10`) acts as your primary bank, while keeping bank robberies and law mechanics enabled. *(Optional: leave `DisableBanking = 0` if you want both banking systems to coexist—Banks of the West operates at physical bank tellers with shared Arthur-to-John savings and death/bounty confiscation risk, while Western Invest handles post-office business ledgers separately.)*
+- **`BankRobberyLawBridge.ini` (Banks of the West, `03 | #01`):** set `DisableBanking = 1` *(recommended for a single unified bank interface)*. This disables the duplicate teller deposit/withdrawal menus so **Western Invest + Stew Pot** (`03 | #10`) acts as your primary bank, while keeping bank robberies and law mechanics enabled. *(Optional: leave `DisableBanking = 0` if you want both banking systems running side by side. Banks of the West operates at physical bank tellers with shared Arthur-to-John savings and death/bounty confiscation risk, while Western Invest handles post-office business ledgers on its own.)*
 
 ### 2. Required file deletions and exclusions
 
@@ -317,7 +317,7 @@ These notes separate confirmed requirements and documented incompatibilities fro
 > [!WARNING]
 > The original Nexus listing was removed after a rights-holder notice. The current archive link is not an official creator-hosted download.
 
-**[24] Nuevo Paraíso: The Forgotten Frontier archive status.** The original Nexus listing was removed after a rights-holder notice, and the link in this repository points to an archive copy rather than an active creator-hosted page. Verify the source and current permissions before downloading or sharing it; this collection does not host the files or grant redistribution rights. Its bundled `=MexicoTrains=.asi` and `lml\RidingTheRails` files are kept intact in this release — the earlier instruction to delete them only applied when Trains Restored was also installed, and Trains Restored has since been removed from this pack, so the conflict no longer applies.
+**[24] Nuevo Paraíso: The Forgotten Frontier archive status.** The original Nexus listing was removed after a rights-holder notice, and the link in this repository points to an archive copy rather than an active creator-hosted page. Verify the source and current permissions before downloading or sharing it; this collection does not host the files or grant redistribution rights. Its bundled `=MexicoTrains=.asi` and `lml\RidingTheRails` files are kept intact in this release. The earlier instruction to delete them only applied when Trains Restored was also installed, and since Trains Restored has been removed from this pack, that conflict no longer applies.
 
 <a id="note-25"></a>
 
@@ -331,7 +331,7 @@ These notes separate confirmed requirements and documented incompatibilities fro
 > [!WARNING]
 > Improved Wanted System has known error/crash reports. If your game is crashing or acting unstable, try disabling or removing this mod as a troubleshooting step.
 
-**[26] Improved Wanted System: known error reports.** Improved Wanted System (`02 | #10`) is known to throw errors for some users. If you are experiencing crashes or other instability and can't isolate the cause, try temporarily disabling or removing this mod to see if it resolves the issue before troubleshooting other mods in the pack.
+**[26] Improved Wanted System: known error reports.** Improved Wanted System (`02 | #10`) is known to throw errors for some users. If your game is crashing or acting unstable and you can't pin down why, try disabling or removing this mod first before you go chasing other mods in the pack.
 
 ## Replaced and Removed Entries
 
@@ -356,7 +356,7 @@ The entries below are not part of the current release.
 | Trains Restored | Removed to reduce system usage. |
 | Cabin at the Lake (and its bundled map maker mod) | Removed to reduce system usage. |
 | John Marston Restoration Project | Removed to reduce system usage; covered by Catalogue Improvements. |
-| Useful Radar: Improved Waypoint System | Removed — known to throw too many errors. |
+| Useful Radar: Improved Waypoint System | Removed, known to throw too many errors. |
 
 ## Before you install
 - Back up the game folder, saves and mod configuration files before installing.
