@@ -15,7 +15,7 @@ Every mod, script, loader, framework, tool, model, texture, sound, code file and
 
 ### Creator and contributor credits
 
-The following credits cover the 56 main entries, 3 optional overhauls and 2 desktop utilities in the current index. Handles are preserved as published by the creators.
+The following credits cover the 52 main entries, 3 optional overhauls and 2 desktop utilities in the current index. Handles are preserved as published by the creators.
 
 #### 00 - Core and foundation
 
@@ -35,7 +35,6 @@ The following credits cover the 56 main entries, 3 optional overhauls and 2 desk
 
 | Project | Creator(s) / credits |
 |---|---|
-| [John Marston Restoration Project](https://www.nexusmods.com/reddeadredemption2/mods/478) | GuiCORLEONEx794 |
 | [Catalogue Improvements](https://www.nexusmods.com/reddeadredemption2/mods/5440) | iAbokai and suika1885 |
 | [Extended Player Animations](https://www.nexusmods.com/reddeadredemption2/mods/1420) | iAbokai |
 | [A.E.M.: Authentic Euphoria Motions](https://www.nexusmods.com/reddeadredemption2/mods/1675) | VolaticWolf |
@@ -86,7 +85,6 @@ The following credits cover the 56 main entries, 3 optional overhauls and 2 desk
 | [Horse Eye Draw Distance Fix](https://www.nexusmods.com/reddeadredemption2/mods/5607) | goldenplaysterraria |
 | [Ridgewood Horse Fence](https://www.nexusmods.com/reddeadredemption2/mods/7815) | Vex and Apra; uploaded by 1Vex16 |
 | [Instant Travel](https://www.nexusmods.com/reddeadredemption2/mods/331) | opariffazman |
-| [Trains Restored](https://www.nexusmods.com/reddeadredemption2/mods/11325) | Kazzy |
 | [Unbridled](https://www.nexusmods.com/reddeadredemption2/mods/12456) | bitofmoss |
 
 #### 05 - World and maps
@@ -94,7 +92,6 @@ The following credits cover the 56 main entries, 3 optional overhauls and 2 desk
 | Project | Creator(s) / credits |
 |---|---|
 | [Custom Gang Mod](https://www.nexusmods.com/reddeadredemption2/mods/1240) | SergeantJoe |
-| [Cabin at the Lake](https://www.nexusmods.com/reddeadredemption2/mods/6705) | Amnu42 |
 | [Nuevo Paraíso: The Forgotten Frontier](https://archive.org/details/nuevo-paraiso-the-forgotten-frontier) | Mexico Team; published on Nexus Mods by Rixus724. Full team credits are listed below. |
 | [Red Dead Presence](https://www.nexusmods.com/reddeadredemption2/mods/3268) | root-cause; uploaded by cryyys |
 | [Random Events Mod](https://www.nexusmods.com/reddeadredemption2/mods/9379) | knoxien |
@@ -109,13 +106,7 @@ The following credits cover the 56 main entries, 3 optional overhauls and 2 desk
 
 The original Nexus listing was removed following a rights-holder notice. The archive link in the index is not an active creator-hosted download, so verify the source and permissions before using or sharing it.
 
-#### 06 - Navigation and interface
-
-| Project | Creator(s) / credits |
-|---|---|
-| [Useful Radar: Improved Waypoint System](https://www.nexusmods.com/reddeadredemption2/mods/12304) | riloband |
-
-#### 07 - Performance, fixes and utilities
+#### 06 - Performance, fixes and utilities
 
 | Project | Creator(s) / credits |
 |---|---|
