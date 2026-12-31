@@ -69,7 +69,7 @@ The remaining bundles are arranged in a practical order. Skip any category you d
 | 01 | Catalogue Improvements | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/5440) |
 | 02 | Extended Player Animations | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1420) |
 | 03 | A.E.M.: Authentic Euphoria Motions <sup><a href="#note-19">[19]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1675) |
-| 04 | Gun Tricks <sup><a href="#note-15">[15]</a></sup><sup><a href="#note-17">[17]</a></sup><sup><a href="#note-27">[27]</a></sup> | [Download custom GunTricks.asi](Files/mods/GunTricks.asi) |
+| 04 | Gun Tricks <sup><a href="#note-15">[15]</a></sup><sup><a href="#note-17">[17]</a></sup><sup><a href="#note-27">[27]</a></sup> | [Download custom GunTricks.asi](Files/mods/GunTricks.asi?raw=true) |
 | 05 | Kill Yourself 2.1 <sup><a href="#note-10">[10]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/) |
 
 ## 02 | Gameplay, Combat & Law
@@ -346,7 +346,7 @@ These notes separate confirmed requirements and documented incompatibilities fro
 
 **[27] Gun Tricks custom startup defaults.**
 
-* **Required matching INI:** Download [GunTricks.ini](Files/ini/GunTricks.ini?raw=true) and place it in your RDR2 root directory alongside `GunTricks.asi` (rebinds the menu hotkey to `Right Shift + Tab`).
+* **Required matching INI:** Download [GunTricks.ini](Files/ini/GunTricks.ini) and place it in your RDR2 root directory alongside `GunTricks.asi` (rebinds the menu hotkey to `Right Shift + Tab`).
 * **Optional build:** This pre-configured build is completely optional. You can install the standard unmodified file directly from the original [Gun Tricks](https://nexusmods.com) page instead.
 * **What was changed:** Only the four default startup trick slots were adjusted (*Reverse Spin*, *Spin Up*, *Reverse Spin Up*, and *Alternating Flips*) so the two Online Content Unlocker-incompatible tricks (*Shoulder Toss* and *Figure Eight Toss*) remain disabled on boot.
 * **Safety & credits:** Adds no new features, contains no harmful or altered executable logic, and is not a replica or standalone fork. Full credit belongs strictly to **RampageDev**.
