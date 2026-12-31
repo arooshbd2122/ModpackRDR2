@@ -69,7 +69,7 @@ The remaining bundles are arranged in a practical order. Skip any category you d
 | 01 | Catalogue Improvements | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/5440) |
 | 02 | Extended Player Animations | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1420) |
 | 03 | A.E.M.: Authentic Euphoria Motions <sup><a href="#note-19">[19]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1675) |
-| 04 | Gun Tricks <sup><a href="#note-15">[15]</a></sup><sup><a href="#note-17">[17]</a></sup><sup><a href="#note-27">[27]</a></sup> | [Download custom GunTricks.asi](File/mods/GunTricks.asi?raw=true) |
+| 04 | Gun Tricks <sup><a href="#note-15">[15]</a></sup><sup><a href="#note-17">[17]</a></sup><sup><a href="#note-27">[27]</a></sup> | [Download custom GunTricks.asi](File/mods/GunTricks.asi) |
 | 05 | Kill Yourself 2.1 <sup><a href="#note-10">[10]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/) |
 
 ## 02 | Gameplay, Combat & Law
@@ -342,7 +342,7 @@ These notes separate confirmed requirements and documented incompatibilities fro
 <a id="note-27"></a>
 
 > [!WARNING]
-> Optional custom build of RampageDev's Gun Tricks. Also install [GunTricks.ini](Files/ini/GunTricks.ini?raw=true) into your RDR2 root directory alongside `GunTricks.asi`.
+> Optional custom build of RampageDev's Gun Tricks. Also install [GunTricks.ini](Files/ini/GunTricks.ini) into your RDR2 root directory alongside `GunTricks.asi`.
 
 **[27] Gun Tricks custom startup defaults.**
 
