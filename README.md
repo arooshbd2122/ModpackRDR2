@@ -69,7 +69,7 @@ The remaining bundles are arranged in a practical order. Skip any category you d
 | 01 | Catalogue Improvements | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/5440) |
 | 02 | Extended Player Animations | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1420) |
 | 03 | A.E.M.: Authentic Euphoria Motions <sup><a href="#note-19">[19]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1675) |
-| 04 | Gun Tricks <sup><a href="#note-15">[15]</a></sup><sup><a href="#note-17">[17]</a></sup><sup><a href="#note-27">[27]</a></sup> | [Download custom GunTricks.asi](File/mods/GunTricks.asi) |
+| 04 | Gun Tricks <sup><a href="#note-15">[15]</a></sup><sup><a href="#note-17">[17]</a></sup><sup><a href="#note-27">[27]</a></sup> | [Download custom GunTricks.asi](Files/mods/GunTricks.asi) |
 | 05 | Kill Yourself 2.1 <sup><a href="#note-10">[10]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/) |
 
 ## 02 | Gameplay, Combat & Law
