@@ -15,7 +15,7 @@ Every mod, script, loader, framework, tool, model, texture, sound, code file and
 
 ### Creator and contributor credits
 
-The following credits cover the 52 main entries, 3 optional overhauls and 2 desktop utilities in the current index. Handles are preserved as published by the creators.
+The following credits cover the 44 main entries, Custom Gang Mod and 3 optional overhauls, plus 2 desktop utilities in the current index. Handles are preserved as published by the creators. For projects whose current creator details could not be independently confirmed here, use the linked project page as the authoritative credit source.
 
 #### 00 - Core and foundation
 
@@ -62,16 +62,13 @@ The following credits cover the 52 main entries, 3 optional overhauls and 2 desk
 |---|---|
 | [Banks of the West](https://www.nexusmods.com/reddeadredemption2/mods/7289) | tripleXdemN |
 | [Buyable Properties](https://www.nexusmods.com/reddeadredemption2/mods/820) | Bolmin_and_Dick_Hertz |
-| [Selling Guns](https://www.nexusmods.com/reddeadredemption2/mods/245) | bolmin / Bolmin |
 | [Jobs Mod](https://www.nexusmods.com/reddeadredemption2/mods/1183) | Bolmin |
 | [RDR: Contracts](https://www.nexusmods.com/reddeadredemption2/mods/421) | Shtivi |
 | [Harlots](https://www.nexusmods.com/reddeadredemption2/mods/3822) | IvanTheTerrible0ne |
 | [Casual Hookups](https://www.nexusmods.com/reddeadredemption2/mods/7608) | somncoitus |
 | [Love Story](https://www.nexusmods.com/reddeadredemption2/mods/3908) | IvanTheTerrible0ne |
 | [TieYourLasso: Hangman Edition](https://www.nexusmods.com/reddeadredemption2/mods/197) | Shtivi |
-| [Western Invest + Stew Pot](https://www.nexusmods.com/reddeadredemption2/mods/11044) | CanonLabz |
 | [Ranching](https://www.nexusmods.com/reddeadredemption2/mods/10268) | M8Tmods |
-| [Hunting Service](https://www.nexusmods.com/reddeadredemption2/mods/12025) | Faen90 |
 | [Ultimate Hunting Camp Overhaul](https://www.nexusmods.com/reddeadredemption2/mods/10807) | alejahH; special acknowledgement to JuniorCx15 for the initial idea/testing |
 
 #### 04 - Companions, horses and transportation
@@ -79,13 +76,11 @@ The following credits cover the 52 main entries, 3 optional overhauls and 2 desk
 | Project | Creator(s) / credits |
 |---|---|
 | [Dog Companion](https://www.nexusmods.com/reddeadredemption2/mods/725) | Shtivi |
-| [Companion System](https://www.nexusmods.com/reddeadredemption2/mods/1065) | Bolmin / bolmin70 |
-| [Ultimate Wagon: Balloon: Garages: Jobs Overhaul](https://www.nexusmods.com/reddeadredemption2/mods/7264) | AlejahH |
+| [Immersive All-in-One Wagon](https://www.nexusmods.com/reddeadredemption2/mods/11610) | See the current mod page for creator and contributor credits |
 | [Horse Overhaul Mod](https://www.nexusmods.com/reddeadredemption2/mods/2607) | goldenplaysterraria; additional model/asset credits include bolju and KristianD3 |
 | [Horse Eye Draw Distance Fix](https://www.nexusmods.com/reddeadredemption2/mods/5607) | goldenplaysterraria |
 | [Ridgewood Horse Fence](https://www.nexusmods.com/reddeadredemption2/mods/7815) | Vex and Apra; uploaded by 1Vex16 |
 | [Instant Travel](https://www.nexusmods.com/reddeadredemption2/mods/331) | opariffazman |
-| [Unbridled](https://www.nexusmods.com/reddeadredemption2/mods/12456) | bitofmoss |
 
 #### 05 - World and maps
 
@@ -93,8 +88,6 @@ The following credits cover the 52 main entries, 3 optional overhauls and 2 desk
 |---|---|
 | [Custom Gang Mod](https://www.nexusmods.com/reddeadredemption2/mods/1240) | SergeantJoe |
 | [Nuevo Paraíso: The Forgotten Frontier](https://archive.org/details/nuevo-paraiso-the-forgotten-frontier) | Mexico Team; published on Nexus Mods by Rixus724. Full team credits are listed below. |
-| [Red Dead Presence](https://www.nexusmods.com/reddeadredemption2/mods/3268) | root-cause; uploaded by cryyys |
-| [Random Events Mod](https://www.nexusmods.com/reddeadredemption2/mods/9379) | knoxien |
 
 **Nuevo Paraíso project-team credits** (as published in the project credits):
 
@@ -167,7 +160,7 @@ If a creator or rights holder believes an attribution, link or description is in
 ## 8. Reference documents
 
 - [README - overview, post-install work and compatibility notes](README.md)
-- [Complete Mod Index - selected entries and source links](mod-index.md)
+- [Complete Mod Index - selected entries and source links](index.md)
 - [Keybind Reference - controls and potential conflicts](keybinds.md)
 
 ---
