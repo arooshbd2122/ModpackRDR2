@@ -468,6 +468,15 @@ Some LML packages overwrite files from other packages. An incorrect load order c
 
 Use the recommended load order supplied with your mod collection. Correctly arranging LML packages can help reduce conflicts and improve stability, although it cannot guarantee that every crash will be prevented.
 
+### Modpack-specific checks
+
+For this collection, confirm these settings and interactions when diagnosing a modded-game issue:
+
+- In `SirJosephsOnlineContentUnlocker.ini`, use `Animations=1`. It enables Gun Tricks animations while preserving vanilla Story Mode hogtie, grapple and melee behavior. Do not use `Animations=2`; it can cause the RDO self-hogtie target-swap bug.
+- In `EngineFixAndImprovements.ini`, we recommend `CustomVramPoolMB = 0` for automatic VRAM calibration. On integrated GPUs and low-VRAM systems, try `PedMemoryBudgetMB = 320`.
+- Test Immersive All-in-One Wagon alongside Engine Fix and Improvements. Hold `H` to call the wagon, then check whether the wagon wheel/minimap blip appears. If either does not work, temporarily disable Engine Fix and retest to isolate a compatibility issue. The wagon config is generated at `Documents\Rockstar Games\Red Dead Redemption 2\hunting_wagon.ini`; its menu opens with `Z`.
+- If the game is still crashing on load or the modpack feels too heavy, you can safely remove Ultimate Hunting Camp Overhaul (`UHCO.asi`).
+
 ---
 
 ## 7. General Recovery Steps
