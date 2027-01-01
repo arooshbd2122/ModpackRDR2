@@ -37,7 +37,7 @@ This is the ordered inventory for the collection. It is an index, not a substitu
 | 01 | **Catalogue Improvements** | Catalogue and item presentation improvements. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/5440) |
 | 02 | **Extended Player Animations** | Adds/reworks player animation options. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/1420) |
 | 03 | **A.E.M.: Authentic Euphoria Motions** | Euphoria/physics behaviour package; watch shared `physicstasks.ymt` replacements. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/1675) |
-| 04 | **Gun Tricks** | Adds weapon flourish/spinning features; requires online-content unlocker support. | [Author / download page](https://www.nexusmods.com/reddeadredemption2/mods/818) |
+| 04 | **Gun Tricks** | Adds weapon flourish/spinning features; requires online-content unlocker support. | [Open custom GunTricks folder](Files/mods/GunTricks/) |
 | 05 | **Kill Yourself 2.1** | Player animation/exit feature; T key overlaps with Take NPCs Hostage; enRAGE also uses T for a contextual telegraph-clerk interaction. | [Author / download page](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/) |
 
 ## 02 | Gameplay, Combat & Law
