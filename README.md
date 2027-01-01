@@ -50,7 +50,7 @@ The remaining bundles are arranged in a practical order. Skip any category you d
 ---
 
 > [!IMPORTANT]
-> **Mandatory Final Step After Installing All Mods:** Once you have installed all your LML mods, you **must** run **Mod Merger** (by LeDana) and click **Mega merge** to combine overlapping XML/YMT files (such as `catalog_sp.ymt`) across **every single LML mod** in your load order. Do **not** delete your original mod folders afterward—see [Post-install work](#4-merge-all-lml-mods-with-mod-merger-required) for full instructions.
+> **Mandatory Final Step After Installing All Mods:** Once you have installed all your LML mods, you **must** run **Mod Merger** (by LeDana) and click **Mega merge** to combine overlapping XML/YMT files (such as `catalog_sp.ymt`) across **every single LML mod** in your load order. Do **not** delete your original mod folders afterward, see [Post-install work](#4-merge-all-lml-mods-with-mod-merger-required) for full instructions.
 
 ---
 
