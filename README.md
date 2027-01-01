@@ -69,7 +69,7 @@ The remaining bundles are arranged in a practical order. Skip any category you d
 | 01 | Catalogue Improvements | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/5440) |
 | 02 | Extended Player Animations | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1420) |
 | 03 | A.E.M.: Authentic Euphoria Motions <sup><a href="#note-19">[19]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/1675) |
-| 04 | Gun Tricks <sup><a href="#note-15">[15]</a></sup><sup><a href="#note-17">[17]</a></sup><sup><a href="#note-27">[27]</a></sup> | [Download custom GunTricks.asi](Files/mods/GunTricks.asi?raw=true) |
+| 04 | Gun Tricks <sup><a href="#note-15">[15]</a></sup><sup><a href="#note-17">[17]</a></sup><sup><a href="#note-27">[27]</a></sup> | [Open custom GunTricks folder](Files/mods/GunTricks/) ([info](Files/mods/GunTricks/info.md)) |
 | 05 | Kill Yourself 2.1 <sup><a href="#note-10">[10]</a></sup><sup><a href="#note-15">[15]</a></sup> | [Open mod page](https://www.rdr2mods.com/downloads/rdr2/scripts/417-kill-yourself/) |
 
 ## 02 | Gameplay, Combat & Law
@@ -117,6 +117,7 @@ The remaining bundles are arranged in a practical order. Skip any category you d
 | 06 | Instant Travel | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/331) |
 
 ## 05 | World, Maps & Immersion
+
 | # | Mod | Download |
 |---:|---|---|
 | 01 | Nuevo Paraíso: The Forgotten Frontier <sup><a href="#note-24">[24]</a></sup> | [Archived project files](https://archive.org/details/nuevo-paraiso-the-forgotten-frontier) |
@@ -157,12 +158,13 @@ Apply these configuration changes, file cleanups and load-order adjustments afte
 
 ### 1. Keybind and INI adjustments (RDR2 root directory)
 
-- **`SirJosephsOnlineContentUnlocker.ini` (Core & Foundation):** set `Animations=1`. This enables Gun Tricks animations while preserving vanilla Story Mode hogtie, grapple and melee mechanics; `Animations=2` can trigger the RDO self-hogtie target-swap bug.
+- **`SirJosephsOnlineContentUnlocker.ini` (Sir Joseph's Enhanced Online Content Unlocker, `00 | #03`):** set `Animations=1`. This keeps weapon and Gun Tricks animations enabled while leaving vanilla Story Mode hogtie, grapple and melee mechanics untouched (`Animations=2` can trigger the RDO self-hogtie target-swap bug).
 - **`KillYourself.ini` (Kill Yourself 2.1, `01 | #05`):** keep the default `MANUAL_MODE=K`, set `MULTI_MODE=-` (maps to `Insert`), and set `MAKE_NPCS_KILL_THEMSELVES_ENABLED=0`. Use a single ASCII character for `MULTI_MODE`; the INI parser reads only its first character and passes its ASCII code directly to Windows virtual-key checks (`-` = ASCII `45` / `VK_INSERT`). This moves the multi-mode action off **Take NPCs Hostage**'s double-tap `T` and enRAGE's contextual telegraph-clerk interaction (`T`).
 - **`Masked.ini` (Masked: Bounty and Honor, `02 | #04`):** under `[HonorDisplay]`, set `Enabled=0`. This hides the numeric honor value popup when pressing `Left Alt` or `D-Pad Down`, while leaving the masked bounty and honor mechanics active.
+
 ### 2. Required file deletions and exclusions
 
-- **Periodic 5-Second Stutter Fix (excluded):** do not add the standalone fix alongside **Engine Fix and Improvements: Stutter Begone** (`07 | #02`), which is the selected workaround and already provides network-state query caching through `CacheNetworkStateQueries`.
+- **Periodic 5-Second Stutter Fix (excluded):** do not add the standalone fix alongside **Engine Fix and Improvements: Stutter Begone** (`06 | #02`), which is the selected workaround and already provides network-state query caching through `CacheNetworkStateQueries`.
 
 ### 3. Lenny's Mod Loader (LML) load order
 
@@ -189,8 +191,8 @@ In `ModManager.exe`, arrange your LML packages in this exact **top-to-bottom** o
 
 ### 4. Gameplay and progression notes
 
-- **Wagon controls and config:** hold `H` to call the Immersive All-in-One Wagon and press `Z` to open its menu. Its configuration file is generated at `Documents\Rockstar Games\Red Dead Redemption 2\hunting_wagon.ini`.
-- **Back up mod data:** keep copies of `UHO.dat`, the wagon's `hunting_wagon.ini`, and Banks of the West data files before updating or removing their respective mods. Banks of the West can create `.cooldowns.dat` and `.txlog.dat`. If UHCO does not generate `UHO.dat`, follow the author's troubleshooting instructions, which may require running both `RDR2.exe` and `PlayRDR2.exe` as administrator.
+- **Wagon controls and config:** hold `H` to call the **Immersive All-in-One Wagon** and press `Z` to open its menu. Its configuration file is generated at `Documents\Rockstar Games\Red Dead Redemption 2\hunting_wagon.ini`.
+- **Back up mod data:** keep copies of `UHO.dat`, `hunting_wagon.ini`, and Banks of the West data files before updating or removing their respective mods. Banks of the West can create `.cooldowns.dat` and `.txlog.dat`. If UHCO does not generate `UHO.dat`, follow the author's troubleshooting instructions, which may require running both `RDR2.exe` and `PlayRDR2.exe` as administrator.
 
 The optional `system.xml` preset is not part of this release. If it is added later, treat it as a starting point rather than a universal performance fix. Back up your existing file and review resolution, refresh rate, HDR and graphics API settings before using it.
 
@@ -221,15 +223,15 @@ These notes separate confirmed requirements and documented incompatibilities fro
 
 <a id="note-5"></a>
 
-**[5] Property and economy systems.** Buyable Properties is a Ranching dependency, while Ranching's runtime instructions are inconsistent, so check its current page. The optional 1899 Economy Overhaul broadly changes prices and payouts.
+**[5] Banking, property and economy systems.** Banks of the West handles physical bank teller deposits and withdrawals (shared Arthur-to-John savings with death/bounty confiscation risk) alongside bank robberies and law mechanics. Buyable Properties is a Ranching dependency, while Ranching's runtime instructions are inconsistent, so check its current page. The optional 1899 Economy Overhaul broadly changes prices and payouts.
 
 <a id="note-6"></a>
 
-**[6] Horse-system interaction.** Horse Overhaul Mod and optional RDR2 Care Overhaul affect overlapping horse appearance, stats, behaviour or care, but no blanket incompatibility is confirmed. Test coats, tack and care systems individually, especially if T.W.O. is also enabled.
+**[6] Horse-system interaction.** Horse Overhaul Mod and optional RDR2 Care Overhaul affect overlapping horse appearance, stats, behaviour or care, but no blanket incompatibility is confirmed. Test coats, tack, commands and care systems individually, especially if T.W.O. is also enabled.
 
 <a id="note-7"></a>
 
-**[7] Hunting, animal handoffs and deliveries.** Ranching, UHCO, Jobs Mod and Immersive All-in-One Wagon may all handle animal transport, processing or delivery, so check for duplicated or missing carcasses, pelts and cargo. Test the wagon alongside Engine Fix and Improvements, including whether holding `H` calls it and whether its minimap blip appears. UHCO v1.2 supports horse-cargo integrations.
+**[7] Hunting, animal handoffs and deliveries.** Ranching, UHCO, Jobs Mod and Immersive All-in-One Wagon may all handle animal transport, processing or delivery, so check for duplicated or missing carcasses, pelts and cargo. Test the wagon alongside Engine Fix and Improvements, including whether holding `H` calls it and whether its minimap wheel blip appears. UHCO v1.2 supports horse-cargo integrations.
 
 <a id="note-8"></a>
 
@@ -240,7 +242,7 @@ These notes separate confirmed requirements and documented incompatibilities fro
 
 <a id="note-10"></a>
 
-**[10] Kill Yourself 2.1.** Install `KillYourself.asi` and its INI in the game root; it requires Script Hook V2 and an ASI loader, not LML. Keep the default `MANUAL_MODE=K`, set `MULTI_MODE=-` (`Insert`), and set `MAKE_NPCS_KILL_THEMSELVES_ENABLED=0` in `KillYourself.ini` (defaults: `K`, `T`, and `1`). Use one ASCII character for `MULTI_MODE` because the INI parser reads only its first character; `-` maps to ASCII `45` / `Insert`. This moves multi-mode off Take NPCs Hostage's double-tap `T` and enRAGE's telegraph-clerk interaction.
+**[10] Kill Yourself 2.1.** Install `KillYourself.asi` and its INI in the game root; it requires Script Hook V2 and an ASI loader, not LML. Keep the default `MANUAL_MODE=K`, set `MULTI_MODE=-` (`Insert`), and set `MAKE_NPCS_KILL_THEMSELVES_ENABLED=0` in `KillYourself.ini` (defaults: `K`, `T`, and `1`). Use single ASCII characters only because the INI parser reads only the first character (`-` = ASCII `45` / `Insert`, whereas writing `Insert` maps to `I`). This moves multi-mode off Take NPCs Hostage's double-tap `T` and enRAGE's telegraph-clerk interaction.
 
 <a id="note-11"></a>
 
@@ -280,7 +282,7 @@ These notes separate confirmed requirements and documented incompatibilities fro
 > [!IMPORTANT]
 > Install only one online-content unlocker.
 
-**[17] Online-content unlocker: use one.** Sir Joseph's Enhanced Online Content Unlocker is the selected unlocker; remove other unlocker packages such as LML OCU, LITE/Better LITE or an unlocker `version.dll` before installing it. Do not confuse an unlocker `version.dll` with a separate ASI-loader `version.dll`, and do not install Gun Tricks' optional unlocker files on top of Sir Joseph's OCU.
+**[17] Online-content unlocker: use one.** Sir Joseph's Enhanced Online Content Unlocker is the selected unlocker; remove other unlocker packages such as LML OCU, LITE/Better LITE or an unlocker `version.dll` before installing it. Do not confuse an unlocker `version.dll` with a separate ASI-loader `version.dll`, and do not install Gun Tricks' optional unlocker files on top of Sir Joseph's OCU. Set `Animations=1` in `SirJosephsOnlineContentUnlocker.ini` so Gun Tricks animations work without overriding vanilla Story Mode hogtie, grapple and melee mechanics.
 
 <a id="note-19"></a>
 
@@ -299,14 +301,14 @@ These notes separate confirmed requirements and documented incompatibilities fro
 > [!WARNING]
 > The original Nexus listing was removed after a rights-holder notice. The current archive link is not an official creator-hosted download.
 
-**[24] Nuevo Paraíso: The Forgotten Frontier archive status.** The original Nexus listing was removed after a rights-holder notice, and the link in this repository points to an archive copy rather than an active creator-hosted page. Verify the source and current permissions before downloading or sharing it; this collection does not host the files or grant redistribution rights. Keep the mod's own `=MexicoTrains=.asi` and `lml\RidingTheRails` files installed.
+**[24] Nuevo Paraíso: The Forgotten Frontier archive status.** The original Nexus listing was removed after a rights-holder notice, and the link in this repository points to an archive copy rather than an active creator-hosted page. Verify the source and current permissions before downloading or sharing it; this collection does not host the files or grant redistribution rights. Its bundled `=MexicoTrains=.asi` and `lml\RidingTheRails` files are kept intact in this release. The earlier instruction to delete them only applied when Trains Restored was also installed, and since Trains Restored has been removed from this pack, that conflict no longer applies.
 
 <a id="note-25"></a>
 
 > [!TIP]
-> For integrated GPUs and low-VRAM systems, use `CustomVramPoolMB = 0` for automatic calibration and try `PedMemoryBudgetMB = 320` in `EngineFixAndImprovements.ini`.
+> **Integrated GPU (Intel Iris Xe) users:** use `CustomVramPoolMB = 0` (automatic calibration) and `PedMemoryBudgetMB = 320` in `EngineFixAndImprovements.ini` to prevent mid-session `ERR_GFX_STATE` crashes.
 
-**[25] Engine Fix and Improvements and wagon compatibility.** In `EngineFixAndImprovements.ini`, we recommend `CustomVramPoolMB = 0` for automatic VRAM calibration and `PedMemoryBudgetMB = 320` on integrated GPUs or low-VRAM systems. Test Immersive All-in-One Wagon alongside Engine Fix: hold `H` to call the wagon and check whether its wheel/minimap blip appears. If either behavior fails, test with Engine Fix disabled to isolate the interaction.
+**[25] Engine Fix and Improvements: Vulkan, iGPU & wagon compatibility.** Default `EngineFixAndImprovements.ini` enables `ExpandStagingBlocks = true` (`StagingBlockMB = 64`) and relies on dedicated-VRAM auto-calibration (`CustomVramPoolMB = 0`). On integrated GPUs such as Intel Iris Xe (which report 128 MB of dedicated device-local VRAM while sharing system RAM), hardcoding high texture pool caps can overflow memory under heavy LML texture loads (`WhyEm's DLC`, `Nuevo Paraíso`, `Horse Overhaul Mod`) and trigger a Windows display-driver reset (`ERR_GFX_STATE`). If you play on an iGPU with 16–32 GB of system RAM, keep `ExpandStagingBlocks = true`, `StagingBlockMB = 64`, `CustomVramPoolMB = 0` (automatic calibration), and `PedMemoryBudgetMB = 320` in `EngineFixAndImprovements.ini` (keep `HeavyTelemetry = false` for normal play), alongside `<transferQueuesEnabled value="false" />` in `system.xml`. Also test **Immersive All-in-One Wagon** alongside Engine Fix: hold `H` to call the wagon and verify that its minimap wheel blip appears.
 
 <a id="note-26"></a>
 
@@ -318,12 +320,12 @@ These notes separate confirmed requirements and documented incompatibilities fro
 <a id="note-27"></a>
 
 > [!WARNING]
-> Optional custom build of RampageDev's Gun Tricks. Also install [GunTricks.ini](Files/ini/GunTricks.ini) into your RDR2 root directory alongside `GunTricks.asi`.
+> Optional custom build of RampageDev's Gun Tricks. Also install [GunTricks.ini](Files/mods/GunTricks/GunTricks.ini?raw=true) into your RDR2 root directory alongside [`GunTricks.asi`](Files/mods/GunTricks/GunTricks.asi?raw=true).
 
 **[27] Gun Tricks custom startup defaults.**
 
-* **Required matching INI:** Download [GunTricks.ini](Files/ini/GunTricks.ini) and place it in your RDR2 root directory alongside `GunTricks.asi` (rebinds the menu hotkey to `Right Shift + Tab`).
-* **Optional build:** This pre-configured build is completely optional. You can install the standard unmodified file directly from the original [Gun Tricks](https://nexusmods.com) page instead.
+* **Required matching INI:** Download [GunTricks.ini](Files/mods/GunTricks/GunTricks.ini?raw=true) and place it in your RDR2 root directory alongside [`GunTricks.asi`](Files/mods/GunTricks/GunTricks.asi?raw=true) (rebinds the menu hotkey to `Right Shift + Tab`). See [info.md](Files/mods/GunTricks/info.md) for full details.
+* **Optional build:** This pre-configured build is completely optional. You can install the standard unmodified file directly from the original [Gun Tricks](https://www.nexusmods.com/reddeadredemption2/mods/818) page instead.
 * **What was changed:** Only the four default startup trick slots were adjusted (*Reverse Spin*, *Spin Up*, *Reverse Spin Up*, and *Alternating Flips*) so the two Online Content Unlocker-incompatible tricks (*Shoulder Toss* and *Figure Eight Toss*) remain disabled on boot.
 * **Safety & credits:** Adds no new features, contains no harmful or altered executable logic, and is not a replica or standalone fork. Full credit belongs strictly to **RampageDev**.
 
@@ -336,6 +338,8 @@ The entries below are not part of the current release.
 | Bank Robberies | Replaced by Banks of the West: Bank Robberies and Death Rebalance. |
 | LeDana Online Content Unlocker | Replaced by Sir Joseph’s Enhanced Online Content Unlocker. |
 | No Honor Loss when Masked | Replaced by Masked (Bounty and Honor). |
+| Hunting Wagon | Replaced by Immersive All-in-One Wagon. |
+| Ultimate Wagon: Balloon: Garages: Jobs Overhaul | Replaced by Immersive All-in-One Wagon to reduce texture and script overhead. |
 | Nuevo Paraíso Mexico WIP | Replaced by Nuevo Paraíso: The Forgotten Frontier. |
 | A Modest Memory Pool Booster | Replaced by Engine Fix and Improvements: Stutter Begone. |
 | Pool Manager | Replaced by Engine Fix and Improvements: Stutter Begone. |
@@ -346,6 +350,18 @@ The entries below are not part of the current release.
 | HeartLand Ranch | Removed from this release after testing; its intrusive menu behaviour and frequent appearance did not fit the collection's immersion goals. |
 | Cowboy Radio | Removed after testing identified it as the source of the reported issue; external music playback is the preferred option. |
 | Periodic 5-Second Stutter Fix | Excluded because Engine Fix and Improvements is the selected stutter workaround. |
+| Trains Restored | Removed to reduce system usage and avoid overwriting Nuevo Paraíso's train scripts. |
+| Cabin at the Lake (and its bundled map maker mod) | Removed to reduce system usage. |
+| John Marston Restoration Project | Removed to reduce system usage; covered by Catalogue Improvements. |
+| Useful Radar: Improved Waypoint System | Removed; known to throw frequent memory errors on load. |
+| Selling Guns | Removed to streamline the collection. |
+| Hunting Service | Removed due to memory errors and overlap with UHCO. |
+| Western Invest + Stew Pot | Removed to reduce background script overhead; Banks of the West serves as the primary bank. |
+| Companion System | Removed to reduce background script overhead. |
+| Unbridled | Removed to reduce script overhead and overlap with Horse Overhaul Mod. |
+| Red Dead Presence | Removed due to save/load issues and background overhead. |
+| Random Events Mod (REM) | Removed to reduce ambient script overhead. |
+| Custom Gang Mod | Demoted from the main collection to an optional add-on in section `05`. |
 
 ## Before you install
 - Back up the game folder, saves and mod configuration files before installing.
