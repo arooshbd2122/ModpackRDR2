@@ -2,19 +2,17 @@
 <p align="center"><strong>THE WESTERN SANDBOX</strong></p>
 <p align="center">A curated Red Dead Redemption 2 Story Mode loadout built around grounded gameplay, useful systems, and a world with more to discover.</p>
 
----
-
 ## Table of Contents
 
-1. [00 | Core & Foundation](#00-core-foundation)
-2. [01 | Player, Character & Animations](#01-player-character-animations)
-3. [02 | Gameplay, Combat & Law](#02-gameplay-combat-law)
-4. [03 | Crime, Money, Business & Activities](#03-crime-money-business-activities)
-5. [04 | Companions, Horses & Transportation](#04-companions-horses-transportation)
-6. [05 | World, Maps & Immersion](#05-world-maps-immersion)
-7. [06 | Performance, Fixes & Utilities](#06-performance-fixes-utilities)
+1. [00 | Core & Foundation](#00--core--foundation)
+2. [01 | Player, Character & Animations](#01--player-character--animations)
+3. [02 | Gameplay, Combat & Law](#02--gameplay-combat--law)
+4. [03 | Crime, Money, Business & Activities](#03--crime-money-business--activities)
+5. [04 | Companions, Horses & Transportation](#04--companions-horses--transportation)
+6. [05 | World, Maps & Immersion](#05--world-maps--immersion)
+7. [06 | Performance, Fixes & Utilities](#06--performance-fixes--utilities)
 8. [Optional Overhauls](#optional-overhauls)
-9. [Mod Managers](#mod-managers)
+9. [Mod Managers & Utilities](#mod-managers--utilities)
 10. [Post-install work](#post-install-work)
 11. [Notes](#notes)
 12. [Replaced and Removed Entries](#replaced-and-removed-entries)
@@ -39,15 +37,22 @@
 
 - **Main collection:** 44 entries across seven categories, including runtimes, loaders, gameplay mods and supporting fixes
 - **Optional entries:** 4 (Custom Gang Mod and 3 overhauls)
-- **Mod-management utilities:** 2
+- **Mod-management utilities:** 3
 
 > [!IMPORTANT]
-> Install **Core & Foundation** first. Many other mods rely on its tools and loaders.
+> Install **Core & Foundation** first. Many other mods rely on its tools and loaders. Once all mods are installed, finish by running **Mega merge** in **Mod Merger** across all LML mods.
 
 The remaining bundles are arranged in a practical order. Skip any category you do not want, and install a few mods at a time. Launch Story Mode between batches.
 
 > [!TIP]
 > An optional **pre-optimised `system.xml` graphics preset** is planned as a separate repository file. It is not required, and it is not a universal performance guarantee: graphics settings depend on hardware and display. If you choose to use it once uploaded, back up your current `system.xml` first, then review resolution, refresh rate, HDR and graphics API settings. RDR2 normally stores this file in `Documents\Rockstar Games\Red Dead Redemption 2\Settings`. Keep your original so you can restore it easily.
+
+---
+
+> [!IMPORTANT]
+> **Mandatory Final Step After Installing All Mods:** Once you have installed all your LML mods, you **must** run **Mod Merger** (by LeDana) and click **Mega merge** to combine overlapping XML/YMT files (such as `catalog_sp.ymt`) across **every single LML mod** in your load order. Do **not** delete your original mod folders afterward—see [Post-install work](#4-merge-all-lml-mods-with-mod-merger-required) for full instructions.
+
+---
 
 ## 00 | Core & Foundation
 
@@ -143,18 +148,19 @@ These are kept outside the main collection because they make larger changes to s
 | 02 | 1899 Economy Overhaul | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/9116) |
 | 03 | T.W.O.: True Wildlife Overhaul <sup><a href="#note-13">[13]</a></sup><sup><a href="#note-14">[14]</a></sup><sup><a href="#note-15">[15]</a></sup><sup><a href="#note-16">[16]</a></sup><sup><a href="#note-22">[22]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/8215) |
 
-## Mod Managers
+## Mod Managers & Utilities
 
-These tools help install, organise, and remove mods. They are not gameplay mods and are not included in the main collection count.
+These tools help install, organise, merge, and remove mods. They are not gameplay mods and are not included in the main collection count.
 
 | # | Utility | Download |
 |---:|---|---|
 | 01 | CLEAN: Mod Remover and Holster | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/8084) |
 | 02 | Sir Joseph's Fancy RDR2 Mod Manager | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/10762) |
+| 03 | Mod Merger (by LeDana) <sup><a href="#note-28">[28]</a></sup> | [Open mod page](https://www.nexusmods.com/reddeadredemption2/mods/12582) |
 
 ## Post-install work
 
-Apply these configuration changes, file cleanups and load-order adjustments after extracting the collection. They help prevent keybind collisions, duplicate systems and LML file overwrites. Back up your INI files, saves and mod-owned data before making changes.
+Apply these configuration changes, file cleanups, load-order adjustments, and file merges after extracting the collection. They help prevent keybind collisions, duplicate systems, and LML file overwrites. Back up your INI files, saves, and mod-owned data before making changes.
 
 ### 1. Keybind and INI adjustments (RDR2 root directory)
 
@@ -189,7 +195,17 @@ In `ModManager.exe`, arrange your LML packages in this exact **top-to-bottom** o
 > [!IMPORTANT]
 > Keep **Crime and Law Rebalance and Enhancement** (`crime_law`) below **Rededrunk's Ultimate Combat Overhaul, AI Base**. In this tested setup, this allows `crimeinformation.meta` and `combatbehaviour.meta` from Crime and Law Rebalance to take priority.
 
-### 4. Gameplay and progression notes
+### 4. Merge all LML mods with Mod Merger (Required)
+
+After installing every mod and setting the LML load order above, run **[Mod Merger](https://www.nexusmods.com/reddeadredemption2/mods/12582)** as your final step so overlapping XML/YMT files (such as `catalog_sp.ymt` across Red Dead Offline, WhyEm's DLC, Catalogue Improvements, and Improved Wanted System) are combined rather than overwritten:
+
+1. Extract Mod Merger outside your RDR2 game directory and launch `Mod Merger.exe`.
+2. Point it to your RDR2 installation folder if it does not auto-detect it, and use the standalone **Mod Merger** utility rather than the experimental auto-merge bundled inside *Improved Wanted System*.
+3. Click **Mega merge** to scan and merge **every single conflicting LML mod** in your `lml` folder from largest to smallest in one pass.
+4. **Keep all original mod folders intact:** Do **not** delete, move, or rename your older mod folders inside `lml`. The merged folder only contains combined text/data files, while your original folders still hold all models, textures, audio, scripts, and `install.xml` mappings. Mod Merger automatically appends `_old` to the original duplicate files so LML ignores them cleanly.
+5. **Updating or removing mods later:** Always click **Undo merges** inside Mod Merger *before* updating, adding, or removing any LML mod, then run **Mega merge** again afterward.
+
+### 5. Gameplay and progression notes
 
 - **Wagon controls and config:** hold `H` to call the **Immersive All-in-One Wagon** and press `Z` to open its menu. Its configuration file is generated at `Documents\Rockstar Games\Red Dead Redemption 2\hunting_wagon.ini`.
 - **Back up mod data:** keep copies of `UHO.dat`, `hunting_wagon.ini`, and Banks of the West data files before updating or removing their respective mods. Banks of the West can create `.cooldowns.dat` and `.txlog.dat`. If UHCO does not generate `UHO.dat`, follow the author's troubleshooting instructions, which may require running both `RDR2.exe` and `PlayRDR2.exe` as administrator.
@@ -329,6 +345,13 @@ These notes separate confirmed requirements and documented incompatibilities fro
 * **What was changed:** Only the four default startup trick slots were adjusted (*Reverse Spin*, *Spin Up*, *Reverse Spin Up*, and *Alternating Flips*) so the two Online Content Unlocker-incompatible tricks (*Shoulder Toss* and *Figure Eight Toss*) remain disabled on boot.
 * **Safety & credits:** Adds no new features, contains no harmful or altered executable logic, and is not a replica or standalone fork. Full credit belongs strictly to **RampageDev**.
 
+<a id="note-28"></a>
+
+> [!IMPORTANT]
+> Use the standalone Mod Merger utility rather than the experimental auto-merge bundled inside Improved Wanted System, and never delete your original mod folders after merging.
+
+**[28] Mod Merger (Mega merge).** LeDana's standalone Mod Merger (`Mod Managers & Utilities | #03`) is the dedicated, updated successor to the experimental auto-merge built into *Improved Wanted System*. Run **Mega merge** after installing all LML mods so overlapping XML/YMT files (`catalog_sp.ymt`, `shop_items.ymt`, etc.) are merged into a single combined package while original duplicate files are safely renamed with `_old`. Keep all original mod folders intact in `lml`, and always run **Undo merges** in Mod Merger before updating or removing any LML mod.
+
 ## Replaced and Removed Entries
 
 The entries below are not part of the current release.
@@ -370,6 +393,7 @@ The entries below are not part of the current release.
 - Keep track of the exact versions you install.
 - Use ScriptHookRDR2 V2 as the base runtime with the compatibility-fixed ScriptHookRDR2DotNet-V2 from nexusmods 8977, and remove any older Script Hook or DotNet files first; follow note [14].
 - Use only one online-content unlocker; see note [17].
+- After installing all LML mods, run **Mod Merger** and click **Mega merge** to merge every LML mod; see note [28].
 - If your game is crashing, Improved Wanted System is a known source of errors for some users; see note [26].
 
 ---
